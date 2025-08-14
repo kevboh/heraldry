@@ -1,0 +1,12 @@
+# Thistle
+
+![Teazel.](images/Thistle_2313a26b.gif)
+
+(fr. chardon)
+
+This plant, though occurring in coats of [[Arms]], is found more frequently as a [[Badge]] ; it is generally represented [[Slipped]] , as in the margin. The [[Leaves]] are found also separate. Per [[Pale]] [[Azure]] and [[Gules]] three lions [[Rampant]] [[Argent]]; a [[Chief]] per [[Pale]] or and [[Argent]], charged on the [[Dexter]] [[Side]] with a [[Rose]] [[Gules]], and on the [[Sinister]] with a [[Thistle]] [[Vert]]--PEMBROKE [[College]], Oxford, founded
+
+1620. [[Azure]], on a [[Fesse]] [[Argent]] between a [[Thistle]] in [[Chief]] or and a [[Trefoil]] in [[Base]] of the second a [[Cinquefoil]] [[Gules]]--STEERS, [[Ireland]]. [[Gules]], a [[Crosier]] or and [[Sword]] [[Argent]] saltirewise; on a [[Chief]] of the second a [[Thistle]] [[Vert]]--KIRK, [[Scotland]]. [[Argent]], a [[Lion]] [[Passant]] [[Gardant]] [[Gules]] [[Gorged]] with an open [[Crown]] and crowned with an imperial one [[Proper]], holding in the [[Dexter]] [[Paw]] a [[Sword]] of the last defending the [[Thistle]] placed in the [[Dexter]] [[Chief]] [[Point]] [[Vert]], ensigned with a [[Crown]] or--OGILVIE, co. Kincardine. [[Gules]], a [[Bend]] [[Engrailed]] [[Argent]], in [[Chief]] a [[Thistle]] leaved or--GEMMILL, [[Scotland]]. Or, a [[Fesse]] [[Azure]] between three thistles [[Slipped]] [[Vert]], flowered [[Gules]]--Miles SALLEY, Bp. of Llandaff, 1500-16. A [[Thistle]] [[Slipped]] and leaved, ensigned with the imperial [[Crown]], all [[Proper]]--[[Badge]] of [[Scotland]]; [it occurs also amongst the badges of the STUARTS]. D'azur, a trois chardons d'or--De CARDON, [[Lorraine]] et Artois. [[Argent]], on a [[Fesse]] [[Gules]] three oval buckles or; in [[Base]] three [[Thistle]]-[[Leaves]] [[Conjoined]] [[Vert]]--LESLIE, co. Monagham. With the [[Thistle]] may be grouped the [[Teazel]] , used especially in dressing [[Cloth]], and it will be seen to be used both in the insignia of the Exeter WEAVERS' Company(See under Weavers), and of the [[Cloth]]-WORKERS(See under Clothiers). [[Argent]], a [[Chevron]] [[Sable]] between three teazels [[Stalked]] and leaved [[Proper]]--FULHAM. [[Argent]], three teazels [[Slipped]] [[Proper]]--BOWDEN.
+
+---
+*Source: [Parker's Glossary, Page T](https://www.heraldsnet.org/saitou/parker/Jpglosst.htm#Thistle)*

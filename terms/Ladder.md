@@ -1,0 +1,6 @@
+# Ladder
+
+Scaling, (fr. échelle): the military [[Ladder]], with the curved top, is what is intended. The [[Charge]] is perhaps more frequent in Welsh [[Arms]]. In French [[Arms]] the number of rounds(fr. échelons) are occasionally named. [[Argent]], three scaling-ladders [[Bendwise]], [[Two and one]], [[Gules]]--KILLINGWORTH. [[Argent]], a [[Tower]] [[Sable]], having a scaling-[[Ladder]] raised against it in [[[[Bend]] [[Sinister]]]] or--MAUNSELL. Or, three double scaling-ladders [[Sable]]--ASHLIN. [[Azure]], three beacons with ladders or, [[Fired]] [[Gules]]--GERVAYS. [[Azure]], a [[Lion]] [[Rampant]] between in [[Chief]] two castles [[Triple towered]], and in [[Base]] a scaling-[[Ladder]] [[Argent]], a [[Bordure]] or charged with four roses [[Gules]], and as many [[Spear]]-heads [[Sable]] alternately--JAMES. [[Sable]], a [[Spear]]-[[Head]] between three scaling-ladders [[Erect]] [[Argent]]--Sir Robert DE LA VALE. D'or à l'aigle éployée de [[Sable]] portant en ses serres une échelle de cinq échelons d'[[Argent]]--L'ESCHELLE.
+
+---
+*Source: [Parker's Glossary, Page L](https://www.heraldsnet.org/saitou/parker/Jpglossl.htm#Ladder)*

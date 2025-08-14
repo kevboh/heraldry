@@ -1,0 +1,8 @@
+# Ireland
+
+Insignia of. These have been very differently described by early heraldic writers; indeed so much doubt has prevailed concerning them that in the reign of Edward IV. a commission was issued to enquire what they were. [[Azure]], three crowns in [[Pale]] [[Proper]]--According to the commission, temp. ED. IV. [[Gules]], three 'old harpes' [cloyshackes] or, [[Stringed]] [[Argent]], [[Two and one]]--MS. Harl.
+
+304. [Three harps occur as the [[Arms]] of [[Ireland]] upon certain coins of Elizabeth, A.D. 1561.] [[Gules]], a [[Castle]] [[Argent]], a [[Hart]] issuing out of the [[Gate]] in has [[Proper]] colour, [[Horned]] or--Ibid. "[The armes of Yrland] as by the description of strangers is per [[Pale]] [[Gules]] and [[Argent]], in the [[Gules]] an [[Armed]] arme w the poldron arg. holding a [[Sword]] in the gantlet, [[Garnished]] [[Gold]]; in the silv'r a demy splayed egle [[Sable]], membred [[Gules]]."--Ibid. On a [[Field]] [[Vert]] a [[Harp]] or [[Stringed]] [[Argent]]--The[unauthorized] national [[Flag]] of [[Ireland]]. Although our kings were styled lords of [[Ireland]] from the time of its conquest, and even though Henry VIII. was in 1541 declared [[King]] of that island by an Act of Parliament, its armorial [[Ensign]] were not [[Quartered]] with those of [[England]] until the accession of James I. They are now held to be-- [[Azure]], a [[Harp]] or, [[Stringed]] [[Argent]]. [[Crest]]: upon a [[Wreath]] or and [[Azure]], a [[Tower]](sometimes triple-towered) [[Gold]], from the [[Port]], a [[Hart]] [[Springing]] [[Argent]][also a [[Harp]] or [[Stringed]] [[Argent]], but this is properly the [[Badge]]]. See also under Badges .
+
+---
+*Source: [Parker's Glossary, Page I](https://www.heraldsnet.org/saitou/parker/Jpglossi.htm#Ireland)*

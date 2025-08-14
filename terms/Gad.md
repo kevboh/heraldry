@@ -1,0 +1,6 @@
+# Gad
+
+A plate of steel for hammering [[Iron]] upon, borne by the London Company of IRONMONGERS, and represented as in the margin. [[Argent]], on a [[Chevron]] [[Gules]] three swivels or(the middle one paleways, the other two with the line of the [[Chevron]]) between three steel gads [[Azure]]--IRONMONGERS' Company[Incorp. 1463, but [[Arms]] granted 1435, and confirmed 1530.] Another form is borne by a Lincolnshire family, and has been blazoned sometimes as a [[Demi]]-[[Lozenge]]. [[Argent]], a [[Chevron]] between three steel-gads [[Sable]]--BELLESBY, or BILLESBY, of Bylesby. As said before under [[Delf]] , there is great laxity in the [[Blazon]] of charges of this shape, and the same [[Arms]] are variously described. [[Argent]], three gads[or billets, or delves] [[Sable]]--Richard GADDES. [[Ermine]], on a [[Chief]] [[Gules]] two gads[or billets] [[Engrailed]] or--WATTYS. Or, a [[Fesse]] [[Wavy]] between three gads[or delves] [[Sable]]--STANFORD.
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Gad)*

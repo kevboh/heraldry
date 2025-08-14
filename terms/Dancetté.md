@@ -1,0 +1,13 @@
+# Dancetté
+
+![VAVASOUR.](images/Dancetté_6106a6ee.gif)
+![STONOR.](images/Dancetté_9cb978ae.gif)
+![FITZ-JOCELYN.](images/Dancetté_e2698cc8.gif)
+
+Or dancetty, and sometimes dantelly, (fr. [[Denché]]): a zigzag line of [[Partition]] , differing from [[Indented]] only in the indentations, being larger in size, and consequently fewer in number. Dancetty per [[Long]] is a term said to be used by some heralds to signify that the indentations are very deep; so deep as to be equivalent to [[Pily]]. The terms dauncet and [[Dauncelet]] are used evidently for a [[Fesse]] [[Dancetté]], and there are various contractions found in the [[Rolls]], e.g. daunce, daunze, dans, &c. The [[Fesse]] [[Dancetté]] and the division called per [[Fesse]] [[Dancetté]] have but three indentations, unless particularly described otherwise. Or, a [[Fesse]] [[Dancetté]] [[Sable]]--VAVASOUR, Yorkshire. [[Gules]], four bars dancetty [[Argent]]--TOTTENHAM. [[Gules]], a [[Fesse]] dancetty in the upper part or--THORELYS. Monsire [[John]] de STONOR, [[Port]] d'azur une [[Dauncelet]] d'or une [[Chief]] d'or--[[Roll]], temp. ED. III. [[Azure]], two bars dancetty or, a [[Chief]] [[Argent]]--Rt. Hon. Thomas STONOR, [[Baron]] Camoys. [The [[Arms]] are painted as in the margin, in [[Windows]] of Watlington and Pirton churches; also on the tomb ascribed to Sir [[John]] de Stonor Dorchester [[Church]].] Sire Richard LOVEDAY, de [[Azure]], a iij daunces de or--[[Roll]], temp. ED. II. Sire William DEYNCOURT, de [[Argent]], billette de [[Sable]] e un daunce de [[Sable]]--Ibid. Sire Edmon de KENDALE de [[Argent]] a une bende daunce de [[Vert]], et ij coties daunce de [[Goules]]--Ibid. [[Argent]], a [[Fesse]] dancetty with a [[Cross]] formy issuing in [[Chief]] [[Gules]]--[[Arms]] ascribed to Reginald FITZ-JOCELYN, Bp. of [[Bath]] and Wells,
+
+1191. Sire Johan de la RIVIERE, de [[Azure]] a ij daunces de or--[[Roll]], temp. ED. II. [[John]] DEYNCOURT, [[Azure]], ung danse et billety d'or--[[Roll]], temp. [[Hen]]. III. Sir Roger le BRED, de [[Goules]] besaunte de or e un daunce de or--[[Roll]], temp. ED. II. The term [[Downset]] seems a barbarism for dauncet, and as applied to a [[Bend]] signifies [[Fracted]], or broken. In a grammar of Glossary of [[Heraldry]], Harl. MS., No. 1441, fol. 97, the figure of a [[Bend]] is drawn as in the margin. A figure of a double [[Downset]] has already been given under [[Bend]] . Per [[Pale]] [[Argent]] and [[Azure]], a [[Bend]] [[Downset]] counterchanged--ZORKE, [[Cotton]] MS. Tiberius D, 10, fol.
+672. [[Azure]], crusilly [[Argent]], a [[Fesse]] double [[Downset]] [[Ermine]]--MOIGNE, co. Leicester.
+
+---
+*Source: [Parker's Glossary, Page D](https://www.heraldsnet.org/saitou/parker/Jpglossd.htm#Dancette)*

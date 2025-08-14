@@ -1,0 +1,6 @@
+# Gauntlet
+
+A [[Glove]] of mail. The [[Ancient]] form is shewn in the margin, but it is more often represented shewing the fingers. In [[Blazon]] it is necessary to distinguish between the [[Dexter]] and [[Sinister]]; that given in the margin being a [[Sinister]] [[Gauntlet]]. Gauntlets sometimes occur with separate fingers, and thus they may perhaps be represented as in the [[Arms]] of [[Vane]]. An [[Arm]] [[Vambraced]] is not in general understood to have a [[Gauntlet]] unless it be specially mentioned. [[Azure]], three [[Dexter]] gauntlets or--[[Vane]], Rasell, Kent. [[Azure]], three [[Sinister]] gauntlets or--[[Vane]], Lord Bernard. [[Argent]], two bars [[Azure]], on a [[Canton]] [[Gules]] a [[Gauntlet]] grasping a broken [[Sword]] [[Proper]], [[Hilt]] and [[Pomel]] [[Gold]]--STAMFORD, Derby. [[Azure]], a [[Lion]] [[Passant]] [[Argent]] goutté d'or between three [[Dexter]] gauntlets of the second--CONWAY, Callis. [[Gules]], three [[Dexter]] gauntlets [[Pendent]] [[Azure]]; a [[Canton]] [[Chequy]] or and [[Azure]]--DENVERS, Norfolk. [[Sable]], three [[Pairs]] of gauntlets clipping [[Argent]]--PUREFOY, Lancaster.
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Gauntlet)*

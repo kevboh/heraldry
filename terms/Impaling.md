@@ -1,0 +1,11 @@
+# Impaling
+
+![John KEMP. Impaling CANTERBURY.](images/Impaling_f9d4fa8b.gif)
+
+The meaning and object of the [[Impaling]] or setting [[Side]] by [[Side]] two coats of [[Arms]] or more in the same [[Shield]] will be found explained under [[Marshalling]] , as [[Well]] as some of the [[Chief]] rules laid down by heralds respecting the process. An example is here given from a monument which once existed in Dorchester [[Church]], Oxon, which is thus blazoned by Antony à [[Wood]]. Lozengie [[Argent]] and [[Vert]]; on a [[Chevron]] [[Gules]] three bezants; on a [[Chief]] [[Gules]] a [[Goat]]'s [[Head]] [[Erased]] between two cinquefoils or; [[Impaling]], (1) Or, on a [[Chevron]] between three choughs [[Gules]], a [[Crescent]] or; (2) [[Azure]], three hatchets or--William YOUNG and Alicia his wife, which died, May 15,
+
+1430. [[[Wood]] does not given the name of the second wife.] It will be observed that the [[Ordinaries]], or charges, have to be drawn, as a rule, smaller, or at least narrower, than when then whole [[Shield]] is occupied; and what is particularly to be noticed is that when a [[Bordure]] , or an [[Orle]] , or [[Tressure]] occurs, it is, as a rule, not continued round the [[Side]] where the [[Impaling]] takes place; it may be said to be(but not blazoned as) [[Couped]] by the line of impalement. The example given in the margin represents the [[Arms]] of [[John]] KEMP, Abp. of Canterbury,
+1452. [[Azure]], a [[Pastoral [[Staff]]]] in [[Pale]] or, ensigned with a [[Cross]] [[Pattée]] [[Argent]], [[Surmounted by]] a [[Pall]] of the last, [[Edged]] and [[Fringed]] of the second, charged with four crosses [[Pattée]] fitchée [[Sable]], for CANTERBURY; impaled with [[Gules]], three garbes within a [[Bordure]] [[Engrailed]] or, for KEMP. Other illustrations of [[Impaling]] will be found under [[Marshalling]] . It will, as a rule, readily be distinguished form [[Party]] per [[Pale]].
+
+---
+*Source: [Parker's Glossary, Page I](https://www.heraldsnet.org/saitou/parker/Jpglossi.htm#Impaling)*

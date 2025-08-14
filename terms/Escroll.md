@@ -1,0 +1,6 @@
+# Escroll
+
+Or [[Scroll]]: a [[Long]] strip of parchment [[Bearing]] the [[Motto]]. It is for the most part placed below the [[Arms]], but sometimes, especially in [[Scotland]], above the [[Crest]]. Scrolls are occasionally found in both these positions. [[Escroll]] occur rarely as charges . Or, on a [[Bend]] [[Sable]], three [[Ostrich]] [[Feathers]] [[Argent]], the quills [[Transfixed]] through as many escrolls [[Gold]]--Sir Roger de CLARENDON, [natural son of Edward the [[Black]] Prince]. [[Azure]], a [[Lion]] [[Rampant]] or between three escrolls [[Argent]]--GOULD. [[Gules]], a [[Coronet]] or, ensigned by a [[Demi]] [[Swan]] without [[Wings]] [[Argent]]; from the mouth a [[Scroll]] compassing the neck in form of a rein [[Sable]]--BUCKHILL. [[Argent]], a [[Lion]] [[Rampant]] [[Azure]], holding in his [[Dexter]] [[Paw]] a [[Chaplet]] of [[Laurel]] [[Vert]] in [[Chief]] a [[Scroll]] [[Sable]], thereon the [[Word]] Emmanuel or--EMMANUEL [[College]], Cambridge.
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Escroll)*

@@ -1,0 +1,6 @@
+# Baron
+
+The fifth and lowest rank of the British peerage. The title, introduced into [[England]] immediately after the Norman conquest, was originally applied to all the Thanes(or feudal lords under the rank of [[Earl]]) who held great fiefs of several [[Knights]]' fees, but was subsequently restricted to those summoned by writ to parliament, a practice which dates from the reign of [[John]]. The first [[Baron]] by patent was [[John]] Beauchamp of Holt, who was raised to the peerage by K. Richard II. in the eleventh year of his reign(Oct. 10, 1387) by the title of [[Baron]] of Kidderminster. No other instance occurs until 10 [[Hen]]. VI. Barons are not recognised as part of the English nobility quâ [[Baron]], i.e. Lord of the manor, unless they are duly summoned to be a [[Peer]] of Parliament; and before the reign of Charles II. barons, even though peers of the realm, were not allowed to wear coronets q.v., but only the crimson [[Cap]], with a [[Plain]] [[Gold]] band.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Baron)*

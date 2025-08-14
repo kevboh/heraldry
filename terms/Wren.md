@@ -1,0 +1,6 @@
+# Wren
+
+The [[Wren]] and the [[Robin Redbreast]] have been assumed as devices chiefly on account of the name. See also [[Arms]] of ALDRIDGE, under [[Hawthorn]] . [[Argent]], a [[Chevron]] [[Sable]] between three wrens [[Close]] [[Sable]](other wise [[Brown]], and in another case back [[Vert]] and breast [[Gules]])--WRENBURY. [[Argent]], on a [[Chevron]] [[Azure]] three wrens of the first, a [[Chief]] [[Gules]] charged with as many [[Horse]]'s heads [[Erased]] [[Purpure]]--[[Wren]][the [[Chief]] or, charged with as many heads [[Erased]] [[Brown]]--WRENNE, Harl. MS. 1404]. [[Argent]], on a [[Chevron]] between three wrens [[Gules]], as many mullets of the first--MANIGHAM. Per [[Pale]] [[Argent]] and [[Azure]], a [[Fesse]] [[Nebuly]] counterchanged between three robin redbreasts [[Proper]]--ROBYNS, Alderman of London. [[Nebuly]] [[Argent]] and [[Azure]], four [[Birds]](? robins) counterchanged--ROBYNS, co. Cornwall.
+
+---
+*Source: [Parker's Glossary, Page W](https://www.heraldsnet.org/saitou/parker/Jpglossw.htm#Wren)*

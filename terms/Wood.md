@@ -1,0 +1,8 @@
+# Wood
+
+(fr. forêt)
+
+; a small group of trees(generally on a [[Mount]]) is found named in [[Heraldry]] under various terms, e.g. a [[Wood]] , a grove (See [[Grove]] of firs under Pine), or a [[Thicket]], and in one case a [[Forest]]. The term '[[Hurst]],' too, means the same thing, and perhaps bowers in the [[Arms]] of GILLAM. [[Argent]], a [[Lion]] [[Sejant]] in a [[Wood]] all [[Proper]]; on a [[Chief]] [[Wavy]] [[Gules]] a [[Harp]] between two anchors or--[[Wood]], [[Ireland]][conf. 1647]. Or, on a [[Mount]] a [[Stag]] [[Lodged]] in a grove of trees [[Proper]], on a [[Chief]] [[Gules]] a [[Cinquefoil]] between two mullets of the [[Field]]--FERNIE, [[Scotland]]. [[Gules]], a [[Stag]] [[Argent]] [[Lodged]] in a [[Thicket]] of trees [[Vert]]; between the attires three stars of the second--FAIRNIE, [[Scotland]]. [[Argent]], out of a [[Mount]] in [[Base]] a [[Forest]] of trees [[Vert]]--BUSCHE, also FORREST. [[Argent]], in [[Base]] a [[Mount]] [[Vert]], on the [[Sinister]] [[Side]] a [[Hurst]] of [[Oak]]-trees, therefrom issuant a [[Wolf]] [[Passant]] [[Proper]][otherwise, [[Argent]], a [[Wolf]] issuing from a [[Wood]] [[Proper]]]--O'CALLAGHAN, [[Ireland]]. [[Argent]], on a [[Mount]] in [[Base]] a [[Hurst]] [[Proper]]; on a [[Chief]] [[Wavy]] [[Azure]] three fleurs-de-[[Lis]] or--[[France]], Bostock Hall, co. Chester. [[Sable]], on a [[Chevron]] or, between three dolphins [[Embowed]] [[Proper]], as many bowers [[Vert]]--GILLAM, Essex. D'[[Argent]], à une forêt de [[Sinople]]--Ville de NEMOURS, Ile de [[France]].
+
+---
+*Source: [Parker's Glossary, Page W](https://www.heraldsnet.org/saitou/parker/Jpglossw.htm#Wood)*

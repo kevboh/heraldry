@@ -1,0 +1,6 @@
+# Boat
+
+Besides the larger ships q.v., which are somewhat frequent, there are smaller vessels of various kinds used as charges , which may better be classed with the [[Boat]] . Lighter-[[Boat]], open [[Boat]], [[Bark]], [[Skiff]], and [[Raft]]. [[Boat]]-hooks, also the [[Boat]]-oars are borne separately. A common [[Boat]] is the [[Crest]] of the family of AMES. [[Sable]], in [[Base]] on open [[Boat]] with oars in a [[Sea]] [[Proper]], on a [[Chief]] [[Argent]] three crescents [[Vert]]--MACNAB. [[Barry]], [[Wavy]] of six [[Argent]] and [[Azure]], on the middle [[Bar]] a [[Boat]] or; on a [[Chief]] of the second two oars in [[Saltire]] of the third between two cushions of the first tasselled or--Company of WATERMEN[Inc. 1556]. Or, a lighter-[[Boat]] in [[Fesse]] [[Gules]], [in one blazoning, a lighter [[Vessel]] without masts]--DE WOLFO, Swevland. [[Azure]], three barks or--AYER. [[Argent]], a [[Boar]] .... a [[Skiff]] with oars [[Sable]] between the two in [[Base]]--O'MALLEY, co. Mayo. [[Gules]], a [[Raft]] or [[Float]] [[Removed]] or--BRETVILL. Per [[Pale]] [[Gules]] and or, two [[Boar]]-oars in [[Saltire]] [[Azure]]--TORRANCE.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Boat)*

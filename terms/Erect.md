@@ -1,0 +1,6 @@
+# Erect
+
+The term used by heralds for [[Upright]] , as of heads of animals, fishes, &c. also of lions' tails , placed perpendicularly; and of the [[Hand]] in the baronet's [[Badge]] . The [[Word]] should not be used with relation to any [[Charge]], the natural position of which is [[Upright]], as a flower or a [[Tree]]; it is very properly used for [[Leaves]] and fruit, of which the natural position is [[Pendent]]. The [[Word]] is also supposed to be more properly used of certain animals and [[Reptiles]] instead of [[Rampant]] , and of crabs and lobsters instead of [[Haurient]] ; it is sometimes applied even to [[Fish]], though perhaps improperly. Insects also are found blazoned as [[Erect]] , e.g. bees , q.v. [[Argent]], three [[Boar]]'s heads [[Erased]] erected [[Sable]]--[[John]] BOOTHE, Bp. of Exeter, 1465-78. [[Gules]] on a [[Sinister]] [[Hand]] [[Couped]] and [[Erect]] [[Proper]], a human [[Heart]] of the [[Field]] charged with a [[Cross]] [[Argent]]--MULENCAR, Amsterdam. [[Argent]], three crabs [[Erect]] [[Sable]]--ALLYM or AUDLYM. [[Sable]], three salmons [[Erect]] [[Argent]], [[Two and one]]; a [[Chief]] or--KIDSON, Bishopwearmouth, Durham. [[Gules]], three fishes [[Erect]] or, [[Two and one]]--O'CAHANE, [[Ireland]].
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Erect)*

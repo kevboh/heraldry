@@ -1,0 +1,6 @@
+# Wall
+
+(sometimes called a [[Dyke]] , fr. mur): this is generally found named in connection with castles or towns which are walled([[Muraillé]]). A [[Wall]] of this kind should be [[Masoned]] (fr. maçonné) and [[Embattled]](fr. crenellé), even though this be not specified. [[Argent]], a [[Tower]] flanked by a [[Wall]] and two turrets [[Gules]]--DAMAN. [[Gules]], a [[Tower]] [[Embattled]] with a round roof between two other turrets standing on a [[Wall]] extended in [[Fesse]], [[Arched]] inarched ... --BRIDGMORE. .... On a [[Mount]] [[Rising]] out of [[Water]] a [[Castle]] with three towers [[Embattled]] and [[Domed]] and joined to each other by a circular [[Wall]] ... --[[Seal]] of the [[Town]] of BOSNEY, Cornwall. Or, a [[Dyke]][or [[Wall]]] fesswise[[[Masoned]] [[Proper]]] broken down in some places [[Gules]]; on a [[Chief]] [[Sable]] three escallops of the first; in [[Base]] a [[Rose]] as the second--GRAHAM, Inchbrakie, [[Scotland]][similar [[Arms]] borne by GRÆME of Stapleton].
+
+---
+*Source: [Parker's Glossary, Page W](https://www.heraldsnet.org/saitou/parker/Jpglossw.htm#Wall)*

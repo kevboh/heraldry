@@ -1,0 +1,6 @@
+# Lymphad
+
+Or [[Galley]]: an [[Ancient]] [[Ship]] with one [[Mast]], not unfrequent in the [[Heraldry]] of [[Scotland]]. The accompanying figure is copied from a Scottish MS., circ. 1580, in which it is given([[Sable]], in a [[Field]] or) as [[Quartered]] by the [[Earl]] of Argyll. It is the feudal [[Ensign]] of the lordship of LORNE; but it is usually drawn in a different form, and in a [[Field]] [[Argent]]. See also under [[Ship]] . Or, an [[Eagle]] [[Displayed]] [[Gules]] [[Surmounted by]] a [[Lymphad]] [[Sable]]; in the [[Dexter]] [[Chief]] a right [[Hand]] [[Couped]] [[Gules]]--MACDONALD. [[Argent]], on a [[Fesse]] [[Sable]] three cinquefoils of the first on a [[Canton]] [[Azure]] a [[Lymphad]] within a [[Tressure]] [[Flory]] counterflory or--BOSWELL, Auchinleck, co. Ayr, baronetcy; [descended from Thomas Boswell, who fell at Flodden]--BOSWELL, Crawley Grange, co. Bucks. [[Vert]], a [[Lymphad]], her oars in action, sails furled [[Argent]], [[Flag]] [[Gules]]--MICKINDER, or M'KINDER, [[England]]. [[Argent]], a [[Stag]] [[Passant]] [[Gules]], on a [[Canton]] [[Azure]] a [[Galley]] or--PARKER.
+
+---
+*Source: [Parker's Glossary, Page L](https://www.heraldsnet.org/saitou/parker/Jpglossl.htm#Lymphad)*

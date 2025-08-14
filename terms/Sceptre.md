@@ -1,0 +1,6 @@
+# Sceptre
+
+This [[Ensign]] of royal authority is but seldom borne singly. It is occasionally found in connection with a [[Sword]] , the two placed saltirewise, or held in the [[Hand]] of some [[King]] or saint. (See example in the insignia of the [[Town]] of BERWICK under [[King]] ; and in those of the See of LINCOLN under [[Nimbus]] .) [[Azure]], a [[Sceptre]] in [[Bend]] between two crowns or; a [[Chief]] of the last--[[Fox]]. [[Vert]], a [[Sceptre]] surmounted of another in [[Saltire]] or--PERSE. [[Azure]], three sceptres in [[Bend]] or--PORTREA, Barnstaple. [[Azure]], three fleurs-de-[[Lis]] or for Montgomery; quartering in second and third [[Gules]] three annulets or [[Gemmed]] [[Azure]] for Eglinton; all within a [[Bordure]] [[Gold]] charged with a double [[Tressure]] [[Flory]] counterflory [[Gules]]; on a [[Surcoat]][i.e. [[Escutcheon]] [[Over all]]] of the last a [[Sword]] and [[Sceptre]] saltireways [[Proper]]--MONTGOMERY, [[Earl]] of [[Mount]] Alexander.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Sceptre)*

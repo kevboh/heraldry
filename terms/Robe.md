@@ -1,0 +1,6 @@
+# Robe
+
+This is seldom borne singly. A [[King]] is found in his robes ; the Merchant Taylors [[Bear]] two Parliament Robes, which are faced with [[Ermine]] . This is sometimes blazoned as a [[Mantle]] . Or, on a [[Fesse]] between three doves [[Azure]], a [[Robe]] between two garbs of the first--FULMERSTON, Norfolk. [[Argent]], a royal [[Tent]] between two parliament robes [[Gules]] [[Lined]] [[Ermine]], the [[Tent]] [[Garnished]] or, [[Tent]] [[Staff]] and [[Pennon]] of the last, on a [[Chief]] [[Azure]] a [[Lion]] [[Passant]] [[Gardant]] or--Company of MERCHANT TAYLORS[Inc. 1466]. A [[Mantle]] or [[Parliament [[Robe]]]] of estate [[Azure]] [[Lined]] [[Ermine]], the [[Collar]] tied with a string and [[Tassel]] attached or--[[Town]] of BRECKNOCK. [[Argent]], on a [[Cross]] [[Gules]] a [[Bezant]]; thereon a [[Demi]]-[[King]] in his robes all [[Proper]]; in the [[Dexter]] [[Quarter]] a [[Key]] in [[Pale]] of the second--Priory of S.Mary de MENDHAM, Yorkshire.
+
+---
+*Source: [Parker's Glossary, Page R](https://www.heraldsnet.org/saitou/parker/Jpglossr.htm#Robe)*

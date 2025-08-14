@@ -1,0 +1,11 @@
+# Pelican
+
+(fr. [[Pelican]])
+
+This bird is usually drawn with her [[Wings]] [[Endorsed]] , and wounding her breast with her break, i.e. vulning herself. When in her [[Nest]] feeding her young with her blood, she is said to be in her [[Piety]] . [[Azure]], a [[Pelican]] in [[Piety]] or, [[Vulned]] [[Proper]]--Richard [[Fox]], [[Bishop]] of [[Bath]] and Wells, 1492; afterwards of Durham, 1494, and then of Winchester, 1501-1528. [Founder of Corpus Christi [[College]], Oxford.] [[Argent]], a [[Pelican]] in [[Piety]] [[Sable]]--CANTRELL, Monsall, co. Lancaster; and BURY, Suffolk. [[Sable]], a [[Pelican]] in [[Piety]] [[Wings]] [[Displayed]] [[Inverted]] [[Argent]] [[Vulned]] [[Gules]], [[Nest]] or--LYNDE. [[Azure]], a [[Cross]] between in [[Dexter]] [[Chief]] and [[Sinister]] [[Base]] a [[Pelican]] and her [[Nest]], but in [[Sinister]] [[Chief]] and [[Dexter]] [[Base]] a [[Cinquefoil]] [[Argent]]--FOWLER, [[Scotland]]. [[Gules]], a [[Fesse]] or; in [[Chief]] two pelicans vulning themselves of the last--LECHMERE, Rhyd, co. Worcester; Baronetcy,
+
+1818. [[Argent]], on a [[Chevron]] [[Azure]] between three pelicans in [[Piety]] [[Sable]], three cinquefoils or--CRANMER, Abp. of Canterbury,
+1533. [[Azure]], a [[Bend]] or between three pelicans feeding their young [[Argent]]--CRAMOND or CRAWMOND, Auldbar, [[Scotland]]. A [[Pelican]]'s [[Head]] [[Erased]] or otherwise detached from the body must always be drawn in the same position. It must therefore be separated as low as the upper part of the breast. Or, three [[Pelican]]'s heads [[Erased]] [[Sable]]; on a [[Chief]] [[Azure]], a fleur-de-lys between two mullets of the first--[[John]] SCORY, Bp. of Rochester, 1551; of Chichester, 1552; of Hereford, 1559-85. [[Party]] per [[Pale]] [[Argent]] and [[Gules]], three [[Pelican]]'s heads in [[Piety]] counterchanged; on a [[Chief]] [[Azure]] three fleurs-de-lys or--DAVIES, Bp. of S.Asaph, 1560; afterwards of S.David's, 1561-81.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Pelican)*

@@ -1,0 +1,8 @@
+# Fox
+
+Occurs somewhat frequently as an heraldic [[Charge]]. The [[Tod]] is a local name; hence borne by the family of TODD. [[Argent]], two foxes [[Salient]] [[Counter]] [[Salient]] in [[Saltire]], the [[Sinister]] surmounted of the [[Dexter]] [[Gules]]--WILLIAMS, Wynnstay, co. Flint. [[Ermine]], on a [[Fesse]] [[Gules]], a [[Fox]] [[Passant]] or--PROBY, Elton Hall. [[Sable]], on a [[Fesse]] [[Argent]], between three helmets [[Close]] a [[Fox]] [[Courant]] [[Proper]]--KENNEDY. [[Argent]], three [[Fox]]'s heads [[Couped]] [[Gules]]--TODD. [[Quarterly]], first and fourth, [[Argent]], on a [[Bend]] [[Gules]], three dolphins [[Embowed]] or, second and third or, a [[Chevron]] between three [[Fox]]'s heads [[Erased]] [[Gules]]--Edward [[Fox]], Bp. of Hereford, 1535-38. With the [[Fox]] may be classed the [[Genet]], an animal somewhat resembling it, but considerably smaller, and usually [[Grey]] spotted with [[Black]] . It was highly valued on account of its skin, and is made to be the [[Badge]] of an order of knighthood said, according to the legend, to have been instituted by Charles [[Martel]], [[King]] of [[France]], in the year
+
+726. The [[Chief]] instance known of its use is in the Plantagenet [[Badge]] of a [[Genet]] passing between two [[Broom]]-trees(or Plantœ genistœ), given by Edward IV. to his illegitimate son, Arthur Plantagenet, the [[Badge]] thus providing a double pun.
+
+---
+*Source: [Parker's Glossary, Page F](https://www.heraldsnet.org/saitou/parker/Jpglossf.htm#Fox)*

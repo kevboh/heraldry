@@ -1,0 +1,6 @@
+# Ecureuil
+
+(fr.) [[Squirrel]] .
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Ecureuil)*

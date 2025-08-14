@@ -1,0 +1,6 @@
+# Nimbus
+
+Of [[Circle of [[Glory]]]], represents the [[Ring]] of light placed around the heads of [[Saints]], the [[Holy [[Lamb]]]](q.v.) and other sacred subjects. Modern painters often represent it as a circle of [[Sun]]-rays, as around the [[Head]] of S.[[John]] the Baptist, (q.v.). [[Azure]], a [[Book]] [[Gules]] with gilt [[Edged]] [[Leaves]] [[Supporting]] a [[Lamb]] [[Couchant]] [[Argent]] with [[Nimbus]] and [[Staff]] or and [[Banner]] [[Argent]], a [[Cross]] [[Gules]]--[[Arms]] attributed to the Company of STATIONERS, London. [See the [[Arms]] of the Company given under [[Book]].] [[Gules]], two lions [[Passant]] [[Gardant]] or; on a [[Chief]] [[Azure]] the [[[[Virgin]] Mary]], a [[Circle of [[Glory]]]] over her [[Head]], sitting on a [[Tombstone]] issuant from the [[Chief]]; in the [[Dexter]] [[Arm]] the [[Infant]] [[Saviour]], [[Head]] [[Radiant]]; in her [[Sinister]] [[Hand]] a [[Sceptre]] all as the second--The See of LINCOLN. [[Argent]], upon a [[Mount]] [[Vert]] a [[Dove]] [[Rising]] ... nimbed [[Gold]], all between two bars [[Wavy]] [[Azure]] charged with three fishes [[Naiant]] [[Two and one]] or--[[John]] HILSEY, [[Bishop]] of Rochester, 1535-8.
+
+---
+*Source: [Parker's Glossary, Page N](https://www.heraldsnet.org/saitou/parker/Jpglossn.htm#Nimbus)*

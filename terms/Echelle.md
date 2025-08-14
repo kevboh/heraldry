@@ -1,0 +1,6 @@
+# Echelle
+
+(fr.) A [[Ladder]] .
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Echelle)*

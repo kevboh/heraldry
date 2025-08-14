@@ -1,0 +1,6 @@
+# Sex-foil
+
+The term [[Sex-[[Foil]]]] is found in one or two old [[Rolls]] of [[Arms]], and seems to be used for what are elsewhere blazoned as roses : but though the five-[[Foil]] or cinque-[[Foil]] is very common, it has not been observed in modern coats. See also [[Narcissus]] . Simon de VEER, de [[Goules]] trois sixfueilles d'ermyn--[[Roll]], temp. [[Hen]]. III. Monsire de PIERPOUNT, [[Port]] d'[[Argent]], a une lyon de [[Sable]] [[Rampant]] et une [[Urle]] de seyfoils[often drawn as cinquefoils] [[Gules]]--[[Roll]], temp. ED. III. Sire Johan DARCY de [[Argent]], a un escuchon de [[Sable]], od les rosettes[otherwise blazoned sistefoils] de [[Goules]] [[Assis]] en la maniere de [[Bordure]]--[[Roll]], temp. ED. II. [[Argent]], ten six-foils[intended for roses] [[Gules]], four, [[Three, two, and one]]--Joan ROSELEE, [[Roll]], temp. ED. I. [[Sable]], three sixfoils within a [[Bordure]] [[Engrailed]] or--Walter de WIGTONE-[From the coloured [[Roll]] in possession of Society of Antiquaries]. Angemmes, (fr. from lat. ingemmœ), are described as a series of round ornaments drawn like quatrefoils , but with six [[Leaves]], and seem to be confined to French [[Heraldry]]. De gueules, à un écusson d'[[Argent]] à la [[Bordure]] d'angemmes d'or--TANCARVILLE.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Sex foil)*

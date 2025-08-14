@@ -1,0 +1,8 @@
+# Guns
+
+![LEIGH.](images/Guns_c117cb7c.gif)
+
+The [[Cannon]] should be represented mounted , unless otherwise expressed. The [[[[Field]]-[[Pieces]]]] , chamber-[[Pieces]] (or chambers), as they are sometimes called, are varieties, but no special variation in drawing seems to be recognized, except that they are represented, as a rule, unmounted. The [[Culverin]] is a [[Cannon]] with a wide bore in proportion to its length. The smaller [[Guns]] will be found referred to under [[Musket]] . [[Argent]], two [[Guns]] in [[Saltire]] [[Proper]], in [[Chief]] the letter G, and in [[Base]] the letter V, each crowned with a regal [[Crown]]; on the [[Dexter]] [[Side]] in [[Fesse]] a [[Barrel]], and on the [[Sinister]] three balls all of the second--GUNSMITHS' Company[but doubtful if these [[Arms]] are of any authority]. [[Gules]], three cannons barways in [[Pale]], [[Argent]]--GOUNING, Mayor of Bristol[granted 1662]. [[Azure]], three [[[[Field]]-[[Pieces]]]] in [[Pale]] or, on a [[Chief]] [[Argent]] as many pellets[or [[Cannon]]-balls]--BOARD of ORDNANCE. [[Argent]], a [[Chevron]] [[Ermine]] [[Fimbriated]] [[Sable]], between three chamber-[[Pieces]] of the last [[Fired]] [[Proper]]--DE LA CHAMBRE, Radmill, Sussex. [[Argent]], a [[Chevron]] [[Sable]] surmounted of another [[Ermine]]; three chambers, placed transverse of the [[Escutcheon]] of the second [[Fired]] [[Proper]]--CHAMBERS, co. Worcester. [[Argent]], a [[Culverin]] dismounted in [[Fesse]] [[Sable]]--LEIGH. [[Argent]], three bars [[Wavy]] [[Sable]], each charged with as many [[Plates]]; on a [[Chief]] [[Gules]] a [[Culverin]] between two anchors or--GONSTON, Essex.
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Guns)*

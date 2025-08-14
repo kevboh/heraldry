@@ -1,0 +1,6 @@
+# Stones
+
+These are very seldom found separately. Two remarkable cases of cranes holding a stone by their feet are given under [[Crane]] . The [[Stones]] in walls are represented by Masoning . They [[Flag]]-[[Stones]] are found in the insignia of the PAVIOURS' Company; and a marble-stone will be found in the singular [[Coat of [[Arms]]]] given under [[Sengreen]] . Tombstones and Millstones will be found under their several headings; while the [[Star]]-stone is only another name for a [[Shot]] (q.v.) of a particular sort, and [[Gun-stone]] for [[Pellet]](q.v.). Also used with a [[Balista]] . See [[Sling]] As regards the [[Flint-stone]], it is supposed by some to mean a [[Shot]] , but most probably it is simply a flint which is intended. [[Argent]], three [[Wall]]-[[Stones]][? bricks] in [[Pale]] or--BRICKLEY. Or, a [[Chevron]] [[Quarterly]] [[Azure]] and [[Gules]] between three flint-[[Stones]] of the last--STONE, co. Gloucester. [[Vert]], three flint-[[Stones]] [[Argent]]--FLINT. See also stone Billets ; stone-bills under [[Wedge]] ; and stone-fountains under Wells.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Stones)*

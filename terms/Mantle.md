@@ -1,0 +1,6 @@
+# Mantle
+
+(Mantling, or [[Cappeline]], fr. [[Lambrequin]]): this [[Device]] of the painter to give prominence to the [[Coat of [[Arms]]]] and [[Crest]] in considered in theoretical [[Heraldry]] to represent the [[Lambrequin]], or covering of the [[Helmet]], to protect it from the [[Sun]] or rain. Some authorities contend it should be of the principal colour and [[Metal]] of the bearer's [[Arms]] , but [[Red]] and [[White]] have most frequently been used in [[England]]. The Royal mantling should be of [[Gold]] and [[Ermine]]; that of peers is often of crimson(representing crimson velvet), [[Lined]] with [[Ermine]] . This kind of [[Mantle]] cannot be used by ladies, being inseparable from the [[Helmet]]. The [[Robe]] of estate, however , may be used as a [[Mantle]] (fr. manteau), is which sense it may be borne by all ranks of gentlemen, and by peeresses, and it represented as encircling the [[Crest]], if any, and the whole of the [[Shield]] or [[Lozenge]] with its external appendages. The [[Mantle]] may be embroidered on the outside with the [[Arms]] , or be [[Powdered]] with heraldic objects. No [[Man]] of lower rank than a knight(or perhaps than a [[Peer]]) should double his [[Mantle]] with [[Ermine]] .
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Mantle)*

@@ -1,0 +1,6 @@
+# Bishop
+
+In [[Ancient]] times the bishops and other ecclesiastics frequently took a vigorous part in military affairs, and hence in the insignia borne by sees and by religious houses the ordinary military charges appear. In modern times the [[Mitre]](q.v.) has taken the place of the [[Helmet]] and [[Crest]] upon all episcopal [[Arms]]. The [[Bishop]] impales the [[Arms]] of the See with his paternal coat, the former on the [[Dexter]], the latter on the [[Sinister]] [[Side]]. (See [[Achievements]] and [[Marshalling]].) A figure of a [[Bishop]], also in his pontifical vestments, occurs in the [[Arms]] of the See of CLOGHER, as [[Well]] as in those of some of the Scotch sees. [[Azure]], a [[Bishop]][some say S.[[Michael]]] mitred and vested standing in the [[Porch]] of a [[Church]], the [[Dexter]] [[Hand]] [[Elevated]] praying over a [[Cauldron]] on a [[Fire]], and containing three children all [[Proper]]; in his [[Sinister]] [[Hand]] a crozier or--See of ABERDEEN.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Bishop)*

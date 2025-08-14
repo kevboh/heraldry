@@ -1,0 +1,11 @@
+# Debruised
+
+![STUART.](images/Debruised_83a5c459.gif)
+
+(fr. [[Brisé]])
+
+1. a term applied more especially to an animal having an ordinary or other [[Charge]] over it, which also extends over part of the [[Field]] as [[Well]]. It is more usual to [[Blazon]] an ordinary thus treated as [[Surmounted by]] , though there does not appear to be any very definite rule followed as to the distinctive used of the two terms. It will be observed that this differs essentially from one [[Bearing]] being charged with another, because in the latter case the sur-[[Charge]] does not extend into the [[Field]]. [[Argent]], a [[Lion]] [[Rampant]] [[Gules]], [[Debruised]] with a [[[[Ragged]] [[Staff]]]] in [[Bend]] [[Throughout]] or--STUART, [being an augmentation given by [[King]] Charles VI. of [[France]], to Sir Alexander STUART, knight, and since borne by the family upon an [[Inescutcheon]] over their paternal [[Arms]].] [[Azure]], a [[Lion]] [[Rampant]] [[Argent]], [[Debruised]] with a [[Bend]] [[Gules]]--WAYLAND, Kent. [[Argent]], a [[Saltire]] [[Sable]], [[Debruised]] of a [[Pale]] [[Gules]]--[[John]] CONEYBEARE, Bp. of Bristol, 1750-55. [[Sable]], a [[Fesse]] [[Debruised]] by a [[Pile]] or--BRINGBURN. Or, a [[Chevron]] [[Gules]] [[Surmounted by]] a [[Bendlet]] [[Azure]]--Robert de STAFFORD. The terms depressed and [[Oppressed]] seem to have practically the same signification as above. [[Argent]], five annulets, one within the other, [[Azure]], alternately oppressing a [[Cross]] [[Engrailed]] [[Sable]]--Robert GIFFORD, Harl. MS.,
+6137. Or, five annulets, one within the other [[Vert]], [[Embracing]] and [[Depressed by]] a [[Cross]] [[Engrailed]] [[Gules]]--Robert GYFFARD. [[Gules]], a [[Fesse]] [[Ermine]], [[Depressed by]] a [[Pale]] of the same within a [[Bordure]] [[Engrailed]] [[Azure]]--SPONNE. Another application of the [[Word]], but rarely and improperly used, is when a [[Bend]] or [[Chevron]] is broken.
+
+---
+*Source: [Parker's Glossary, Page D](https://www.heraldsnet.org/saitou/parker/Jpglossd.htm#Debruised)*

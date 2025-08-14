@@ -1,0 +1,8 @@
+# Maunch
+
+(fr. [[Manche]])
+
+An [[Ancient]] [[Sleeve]] for as a frequent [[Device]] in the earliest [[Rolls]] of [[Arms]]. Sometimes in French [[Arms]] it is called [[Manche]] mal taillée, to distinguish it from an ordinary [[Sleeve]] . Generally but one maunche is borne. No doubt the three little manches[manchelles] are allusive to the name of MANSEL. Reinauld de MOUN, de [[Goules]] ov ung [[Manche]] d'[[Argent]]--[[Roll]], temp. [[Hen]]. III. Sire Robert THONY, de [[Argent]] a une [[Maunch]] de [[Goules]]--[[Roll]], temp. ED. II. Monsire de HASTINGS [[Port]] d'or a une [[Manche]] de [[Gules]]--[[Roll]], temp. ED. III. Monsire de MOUN, [[Gules]] a une [[Manche]] d'ermin--Ibid. [[Gules]], a [[Maunch]] [[Ermine]], with a [[Hand]] [[Proper]], holding a [[Fleur-de-[[Lis]]]] or--MOHUN, [[Earl]] of Somerset. Or, a [[Maunch]] [[Gules]]--HASTINGS, Oxfordshire. [[Argent]], a [[Maunch]] [[Sable]]--HASTINGS, Leicester. [[Argent]], three sleeves [[Erect]] [[Sable]]--BLAKE. [[Sable]], a [[Hand]] [[Proper]] holding a [[Fleur-de-[[Lis]]]] and vested in a [[Maunch]] issuing from the [[Dexter]] [[Side]] of the [[Shield]] or--CREKE. [[Argent]], an [[Anchor]] [[Azure]] [[Surmounted by]] a [[Maunch]] [[Sable]] charged with three crosses patty of the [[Field]]--COLPOYS. [[Argent]], three maunches [[Sable]]; [another [[Argent]], a [[Chevron]] between three maunches [[Sable]]]--MANSEL. D'or, à une [[Manche]] mal taillée de gueules--DASTING, Normandie. D'or, à trois manches mal taillées de gueules--CONDÉ DE COEMY, [[Champagne]].
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Maunch)*

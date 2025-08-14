@@ -1,0 +1,9 @@
+# Metal
+
+(1.) The metals employed as tinctures in [[Heraldry]] are two in number, that is say or and [[Argent]]. See Tinctures (2.) Blocks of [[Metal]] are frequently introduced into [[Heraldry]], and are called by different names, and are generally conventionally represented. We find [[Ingots of [[Gold]]]] , cakes of [[Copper]], blocks of tin, and pigs of lead. We also find a [[Mineral]] named, viz. the [[Calamine stone]] . [[Argent]], on a [[Chevron]] between three mullets [[Gules]] a [[Crescent]] or; on a [[Chief]] [[Azure]] three [[Ingots of [[Gold]]]] palletwise, fretted with another in [[Bend]] [[Proper]]--WILSON, Sneaton, [[Castle]], Yorkshire. [[Azure]], on a [[Chevron]] [[Engrailed]] three blocks[of [[Metal]]] or, each charged with a [[Cross]] of the second--HOBSON. [[Ermine]], three cakes of [[Copper]] [[Proper]]; on a [[Chief]] [[Gules]] a chamber[i.e. a [[Chamber-piece]]] or--CHAMBERS, London, granted
+
+1723. Or, on a [[Cross]] [[Gules]] between four Cornish Choughs [[Proper]] five blocks of tin marked with the letter W.--KNAPMAN, co. Devon. [[Vert]], on a [[Fesse]] or between three doves [[Close]] [[Argent]] [[Beaked]] and [[Legged]] [[Gules]], each with an [[Ear]] of [[Wheat]] in the [[Bill]] of the second, as many pigs of lead [[Azure]]--GREENSMITH, [[Steeple]] Grange, co. Derby, granted
+1714. Two [[Arms]] [[Embowed]] [[Proper]], both hands holding a [[Calamine stone]] [[Argent]] spotted with [[Red]], [[Yellow]], and [[Blue]]--[[Crest]] of the Society of [[Mineral]] and BATTERY Works, incorporated 1568.
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Metal)*

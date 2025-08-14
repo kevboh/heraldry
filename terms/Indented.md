@@ -1,0 +1,11 @@
+# Indented
+
+![DUNHAM.](images/Indented_a38e0686.gif)
+![HODY.](images/Indented_03c74234.gif)
+
+(fr. [[Denché]])
+
+Sometimes written [[Endented]] : signifies that the edge of the ordinary, or the line of [[Partition]] , is notched after the manner of dancetty, but with smaller [[Teeth]]. It is applied most frequently to the [[Fesse]], though the [[Bend]], the [[Pale]], and the [[Chevron]] are sometimes thus treated; also the [[Chief]] , the indentation of course being in this case only on the under [[Side]] . When the indentations are so deep as that the points touch the [[Alternate]] edges of the ordinary, they are said to be [[Indented]] [[Point]] in [[Point]], or [[Throughout]]. [[Azure]], a [[Chief]] [[Indented]] or--DUNHAM, Lincolnshire. Sire Roger de BAVENT, de [[Argent]], od le chef endente de [[Sable]]--[[Roll]], temp. ED. II. Sire Elys DAUBENY, de [[Goules]] a une [[Fesse]] endente de [[Argent]]--Ibid. [[Azure]], a [[Chevron]] [[Indented]] [[Gules]]--BRIGHTELEY, Devon. [[Azure]], a [[Bend]] [[Indented]] [[Point]] in [[Point]] or and [[Gules]] between six escallops of the second--CRUSE, Devon. [[Argent]], a [[Fesse]] per [[Fesse]] [[Indented]] [[Throughout]] [[Vert]] and [[Sable]], cottised counterchanged[otherwise, a [[Fesse]] [[Indented]] [[Point]] in [[Point]] [[Vert]] and [[Sable]]]--HODY, Dorset. [[Argent]], a [[Fesse]] [[Indented]] [[Point]] in [[Point]] or and [[Gules]]; three trefoils [[Slipped]] in [[Chief]] [[Sable]]--TYLL, Devon. When the indentation of two [[Ordinaries]] intersected one another the term '[[De l'un en l'autre]]' was employed. The number of the [[Endentures]](or indents) is also sometimes given, and it is clear the old endenté answers rather to the modern dancetty. Sire Walter de Fresnes, de [[Goules]] à ij bendes endentes de or e de [[Azure]] le un en le autre. Sire Hugh de Fresnes, de [[Argent]] e de [[Azure]] les bendes endente. [The first might be blazoned '[[Gules]], a [[[[Bend]] per]] [[Bend]] [[Indented]] or and [[Azure]];' the second is intended to have the same [[Field]]]--[[Roll]], temp. ED. II. Sire William de MONTAGU, de [[Argent]], a une [[Fesse]] endente de [[Goules]] a iij [[Endentures]]--Ibid.
+
+---
+*Source: [Parker's Glossary, Page I](https://www.heraldsnet.org/saitou/parker/Jpglossi.htm#Indented)*

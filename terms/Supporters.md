@@ -1,0 +1,8 @@
+# Supporters
+
+(fr. supports and [[Tenants]], the former applied to animals, the latter to human beings)
+
+The figures placed on each [[Side]] of the [[Shield]] to support it. There is much difference of opinion concerning their origin. They are found attached to the arms of Edward III. and Richard II., but the only examples(e.g. in glass, &c.) are of later date, and cannot be accepted as authorities. Perhaps the earliest for which there is contemporary evidence are those [[Supporting]] the arms of Henry VI. Not many [[Supporters]] are found even for peers much before the reign of Henry VIII. At present [[Supporters]] are used in this country by. The [[Sovereign]] and Princes of the blood. (See [[Arms]] , Royal.) Peers and Peeresses, the [[Supporters]] being hereditary. [[Knights]] of the [[Garter]] and [[Knights]] Grand Crosses of the [[Bath]] are also degnified with [[Supporters]] granted to them by [[Garter]] [[King]] of Arms at their creation. Some [[Baronets]] and untitled Gentleman have also the right of [[Bearing]] [[Supporters]], either by patent, or because their ancestors bore them before their ordinary use was restricted to the peerage. In the case of [[Baronets]] they are usually confined to the holder of the title. [[Supporters]] have been granted to several cities and towns as [[Well]] as to the principal Mercantile Companies of the [[City]] of London. They are generally of later date than the insignia which they support, and in some instances is very bad taste.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Supporters)*

@@ -1,0 +1,10 @@
+# Medal
+
+![Penny-yard penny.](images/Medal_aa1bdbc2.gif)
+
+In later coats of [[Arms]] of very [[Debased]] [[Heraldry]] special medals or medallions, clasps, &c., granted for services in war have been frequently adopted. Sometimes a coin is introduced, e.g. a [[Pagoda]] (i.e. a Madras coin), and in one old instance what is called a penny-yard penny . This is a coin which is said to have been struck in Penyard [[Castle]], near Ross, Herefordshire. Or, a [[Lion]] [[Rampant]] [[Gules]], a [[Canton]] of the last, thereon pendant from a [[Mural]] [[Crown]] of the first a [[Riband]] of the second [[Fimbriated]] [[Azure]], a representation of the [[Gold]] [[Medal]] and [[Clasp]] presented for services in the Peninsular War--MACDONALD, Perth. Erminois, on an [[Eagle]] [[Displayed]] double headed [[Gules]] an eastern [[Crown]] or; a [[Chief]] [[Vert]] charged with pendant from a [[Chain]] two oval medallions is [[Pale]], the one [[Bearing]] Arabic characters and the other a [[Dagger]] in [[Fesse]], blade [[Wavy]], [[Point]] downwards, the [[Dexter]] in relief [[Gold]]--Sir Thomas S.RAFFLES, Lieutenant-Governor of Java, &c. [[Gules]], two estoiles, in [[Chief]] [[Argent]] a [[Lion]] [[Passant]]; in [[Base]] or on a [[Chief]] of the second a [[Wreath]] of [[Laurel]] [[Vert]], enclosing two swords in [[Saltire]] [[Proper]], pomels and hilts or; in [[Chief]] the [[Medal]] for Waterloo--MCINNES, Charlton Kings, co. Gloucester. [[Azure]], three palets [[Gules]] on a [[Chief]] [[Azure]] an many martlets of the first with a [[Canton]] of the second charged with the [[Medal]] presented to him by the East India Company [[Proper]]--[[Martin]], Wivenhoe, Essex. [[Azure]], two swords in [[Saltire]] [[Argent]] .... on a [[Chief]] [[Ermine]] a [[Bee]] [[Volant]] between two [[Star]] pagodas [[Proper]]--BLADES, Sheriff of London,
+
+1812. [[Azure]], three penny-yard pence [[Proper]][i.e. [[Argent]]]--SPENCE.
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Medal)*

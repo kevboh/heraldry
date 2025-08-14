@@ -1,0 +1,6 @@
+# Ensign
+
+Or Insignia, (fr. enseigne): the more correct term for the armorial bearings of a Kingdom, of an Office, or of a Community. In common parlance, however, the [[Arms]] of [[England]], or the [[Arms]] of this or that [[Town]], are spoken of. The term ensigned has a different signification, and is used of a [[Charge]] having a [[Cross]] , or [[Mitre]] , or [[Crown]] , placed above it, and the term [[Supporting]] such a [[Charge]] is sometimes used also with the same signification. It is to be distinguished from [[Enfiled]]. A [[Staff]] also may be ensigned with a [[Flag]] . [[Sable]], a [[Chevron]] ensigned with a [[Cross]] patty [[Argent]]--FAIRFIELD. [[Azure]], an [[Annulet]] ensigned with a [[Cross]] patty, and [[Interlaced]] with a [[Saltire]], [[Couped]] and [[Conjoined]] at [[Base]] or--Borough of Southwark. [[Argent]], an [[Oak]] [[Tree]] [[Eradicated]] in [[[[Bend]] [[Sinister]]]] [[Vert]], [[Surmounted by]] a [[Sword]] in [[Bend]] [[Dexter]] [[Azure]], hilted or, ensigned on the front with a royal [[Crown]] of the last--M'GREGOR.
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Ensign)*

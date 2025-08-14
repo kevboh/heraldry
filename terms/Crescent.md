@@ -1,0 +1,8 @@
+# Crescent
+
+(fr. [[Croissant]], old fr. cresaunt, pl. cressanz)
+
+A half-[[Moon]] with the horns uppermost. The other positions of the half-[[Moon]], viz. increscent and decrescent, will be found mentioned under [[Moon]] . A [[Crescent]] is the [[Ancient]] [[Ensign]] of the Turks, and was without doubt introduced into [[Heraldry]](properly so called) by the crusaders, and hence in [[Arms]] dating from Henry III.'s reign onwards it is very frequently employed. It is also the mark of [[Cadency]] assigned to the second house. [[Azure]], a [[Crescent]] [[Argent]]--[[Lucy]]. London. Frank de BOUN, de [[Goules]] ung [[Croissant]] de hermyn, ung [[Urle]] [[Dez]] merlotts d'ermyn--[[Roll]], temp. [[Hen]]. III. Sire William de RYTHE de [[Azure]] a iij cressans de or--[[Roll]], temp. ED. II. Sire Johan de HANLON de [[Goules]] a iij cressanz de [[Argent]]--Ibid. Monsire de RITHERE [[Port]] d'asur a trois cressants d'[[Argent]]--[[Roll]], temp, ED. III. Monsire de WAUTLAND d'[[Argent]] un fes [[Gules]] a deux cressents [[Gules]] en le [[Chief]]--Ibid. [[Sable]], a [[Fesse]] dancetty or, between three crescents [[Argent]]--ROUS, [[Earl]] of Stradbroke. [[Gules]], five crescents or--William de KILKENNY, Bp. of Ely, 1254-56. [[Argent]], a [[Lion]] [[Rampant]] [[Gules]] between five [[Pierced]] mullets, the two in [[Chief]] enclosing a [[Pair]] of crescents [[Sable]], the others as the second--DYSON. In some coats it is noted that the crescents are to be [[Reversed]], i.e. with the horns downwards, and they are then blazoned as [[Pendent]] . [[Gules]], a [[Bend]] [[Argent]] between six crescents '[[Pendent]]' or--Esmond FOLLYOT.
+
+---
+*Source: [Parker's Glossary, Page C](https://www.heraldsnet.org/saitou/parker/Jpglossc.htm#Crescent)*

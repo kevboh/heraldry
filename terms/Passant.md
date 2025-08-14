@@ -1,0 +1,6 @@
+# Passant
+
+A [[Word]] used to express the position of a beast walking past, most frequently applied to the [[Lion]] , q.v. If [[Gardant]] be not added, his [[Head]] musk look straight before him. [[Counter]] [[Passant]] , or [[Repassant]] : [[Passant]] towards the [[Sinister]]. [[Passant]] [[Counter]] [[Passant]] , or [[Passant]] [[Repassant]] : is used of two animals passing each other in contrary directions. The beast passing towards the [[Sinister]], should be in front. [[Passant]] applied to the [[Cross]] (See under [[Banner]] ) is thought to be equivalent to [[Throughout]], but probably means rather [[Over all]] . Walter de BERG, eskartile dargent et de [[Goules]] a une croyz de [[Goules]] [[Passant]]--[[Roll]], temp. [[Hen]]. III. Baudewin de FRIVILLE, de veyr a une croyz [[Passant]] de [[Goules]]--Ibid. Le roy de CHIPRE, de [[Vert]] besanté de [[Goules]] a un croyz dor [[Passant]]--Ib.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Passant)*

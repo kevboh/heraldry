@@ -1,0 +1,11 @@
+# Lily
+
+![MAGDALEN COLLEGE.](images/Lily_b2f4e8f8.gif)
+![Lily.](images/Lily_15e8c3df.gif)
+
+Next to be the [[Rose]] the [[Lily]] is perhaps the most frequently borne of all the [[Flowers]], and there is probably little question that this flower is the original of the [[Fleur-de-[[Lis]]]], which took a conventional form. By some the figure so frequently found is supposed to represent the [[Iris]] and not the [[Lily]]. [[Argent]], on a [[Fesse]] [[Sable]] between three roses [[Gules]] a [[Lily]] of the first--Richard MAYO, [[Bishop]] of Hereford, 1504-16. [[Sable]], three lilies [[Slipped]] [[Argent]], a [[Chief]] per [[Pale]] [[Azure]] and [[Gules]], on the [[Dexter]] [[Side]] a [[Fleur-de-[[Lis]]]] or, on the [[Sinister]] a [[Lion]] of [[England]]--ETON [[College]]. Fusilly [[Ermine]] and [[Sable]] a [[Chief]] of the second, charged with three lilies [[Slipped]] [[Argent]]--MAGDALEN [[College]], Oxford. [William PATTEN, Commonly called WAYNFLETE, [[Bishop]] of Winchester, the founder, added the [[Chief]] to his family [[Arms]].] [[Argent]], in [[Base]] a [[Rock]] with nine points issuant, from each a [[Lily]] all [[Proper]], on a [[Chief]] [[Azure]] a [[Crescent]] between two mullets of the first--ROMILLY, [[Baron]] Romilly,
+
+1865. [[Gules]], a [[Lion]] [[Rampant]] between eight lilies [[Argent]]--DENVILE or DEVILE. [[Gules]], on a [[Fesse]] or, between three [[Wolf]]'s heads [[Erased]] [[Pean]] five lilies [[Slipped]] and [[Inverted]]--LEDIARD, Cirencester. [[Azure]], three roses [[Two and one]] in [[Base]] or; in [[Chief]] as many lilies [[Argent]] [[Stalked]] and leaved [[Vert]]; all within a [[Bordure]] [[Gules]] charged with eight [[Plates]]--BARKING [[Abbey]], Essex. The three lilies represented on the [[Chief]] in the [[Arms]] of the COOPERS' Company(See under [[Grose]] ) are [[Figured]] usually as in the margin. The French heralds use the term [[Lis]] de jardin, or au [[Naturel]], to distinguish the natural [[Lily]] from the conventional [[Fleur-de-[[Lis]]]].
+
+---
+*Source: [Parker's Glossary, Page L](https://www.heraldsnet.org/saitou/parker/Jpglossl.htm#Lily)*

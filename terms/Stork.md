@@ -1,0 +1,6 @@
+# Stork
+
+This bird is found in several coats of [[Arms]], as [[Well]] as the [[Heron]] and [[Crane]], although in the actual drawing it is difficult to distinguish them. The bird is frequently represented with the right [[Leg]] raised. Or, a [[Stork]] [[Statant]]--[[John]] de EGLESCLIFF, Bp. of Connor, afterwards of Llandaff, 1323-47. [[Argent]], on a [[Chevron]] between three storks, as many swans [[Proper]]--POULTERERS' Company, [Inc. 1504]. Or, a [[Stork]] [[Proper]]--SERJEANTS' INN, Chancery Lane. [[Argent]], a [[Stork]] [[Sable]], [[Beaked]] and [[Membered]] [[Gules]]--STARKEY, co. Derby. [[Azure]], three storks, [[Wings]] [[Expanded]] [[Argent]]--GIBSON, Swindon, co. Wilts. [[Azure]], three storks [[Rising]] [[Argent]]--GIBSON, Bp. of Lincoln, 1716, and of London, 1723-48. [[Party]] per [[Fesse]] [[Argent]] and [[Sable]], a [[Pale]] counterchanged, three storks [[Close]] of the second--Edward STOREY, Bp. of Carlisle, 1468, and of Chichester, 1478-1502.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Stork)*

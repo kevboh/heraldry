@@ -1,0 +1,6 @@
+# Fruits
+
+And fruit-trees of various kinds of found as charges , as the synopsis shews. The [[Apple]] , perhaps, is the most frequently used, but it will be seen the [[Pear]] and the [[Plum]], the fig and the [[Quince]], the [[Strawberry]] and the [[Cherry]], the pineapple, the [[Orange]], and the [[Pomegranate]], are all found; and to these may be added the [[Hazel]]-[[Nut]] and the [[Walnut]], as [[Well]] as one or two others. As a rule the fruit should be drawn in its natural position, i.e. [[Pendent]] . When [[Fruits]] are named without any description, probably apples are intended. The term fruited or [[Fructed]](fr. fruité) is often used, and applied not only to ordinary fruit-trees, but to the [[Oak]], [[Almond]], pine, [[Thorn]], [[Cotton]]-[[Tree]], &c. [[Argent]], a [[Tree]] [[Eradicated]] [[Vert]] [[Fructed]] [[Gules]]--Sir Humfrey ESTURE[elsewhere blazoned an [[Apple]]-[[Tree]]]. [[Gules]], three [[Fruits]] an [[Fesse]] [[Argent]], in [[Chief]] two cinquefoils or--COLWYKE. An [[Oak]]-[[Branch]] [[Slipped]] [[Vert]] [[Fructed]] or--BOBART, Brunswick.
+
+---
+*Source: [Parker's Glossary, Page F](https://www.heraldsnet.org/saitou/parker/Jpglossf.htm#Fruits)*

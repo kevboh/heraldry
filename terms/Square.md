@@ -1,0 +1,6 @@
+# Square
+
+An instrument used by carpenters, also by masons. With the [[Carpenter's [[Square]]]] may be noted the single instance of the carpenter's [[Reel]] . [[Argent]], a [[Chevron]] between three carpenter's squares, points [[Dexter]] [[Sable]]--ATHOWE, or ATLOWE. [[Argent]], a [[Chevron]] between three carpenter's squares, the [[Angles]] in [[Sinister]] [[Chief]], [[Gules]]--Elias SYDALL, [[Bishop]] of St.David's 1731; Gloucester, 1731-33. Per [[Pale]] [[Argent]] and [[Sable]], a [[Chevron]] between three mason's squares counterchanged--MASON. [[Sable]], a [[Carpenter's [[Square]]]] or--BEVILL. [[Argent]], on a [[Chevron]] between three [[Pairs]] of [[Compasses]] extended [[Sable]], a joiner's [[Square]] or, and a golden [[Reel]] of line as the first--Company of CARPENTERS, London([[Cotton]] MS. Tib. D. 10), [elsewhere, 'and a [[Reel]] as the last,' [[Stringed]] [[Azure]]]. The term [[Square]] is found sometimes written for [[Squire]] or [[Esquire]], q.v., in the [[Arms]] of MORTIMER, &c., and per [[Square]] is found fancifully and improperly used for [[Quarterly]] .
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Square)*

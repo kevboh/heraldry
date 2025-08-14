@@ -1,0 +1,8 @@
+# Martlet
+
+(fr. [[Merlette]], possibly the [[Diminutive]] of the merula, [[Merle]], or [[Blackbird]])
+
+A bird resembling a [[Swallow]] , with thighs but no visible legs. They form a very common [[Bearing]], being found in early [[Rolls]], and are as common in French [[Arms]] in English. They may be of any [[Tincture]], even of [[Ermine]](See example under [[Crescent]] ), and are very frequently represented in [[Orle]](q.v.). It is used also as the difference of the fourth son. [[Gules]], a [[Fesse]] between six martlets or--BEAUCHAMP, Powick, co. Worc. [[Sable]], a [[Martlet]] [[Argent]]--ADAMS, co. Pembroke. Roger de MERLEY, barrée d'[[Argent]] et de goulz, a la [[Bordure]] d'[[Azure]] et merlots d'or en la bordur--[[Roll]], temp. [[Hen]]. III. Sire Roger de WATEVILL, de [[Argent]] a iij chevrons de [[Goules]], a un merelot de [[Sable]]--[[Roll]], temp. ED. II. Sire Henri de APPELBY de [[Azure]] a vj merelos de or--Ibid. Monsire TEMPEST d'[[Argent]] une cheveron de [[Gules]] entre trois merletts du [[Sable]]--[[Roll]], temp. ED. III. [[Argent]], five fusils [[Conjoined]] in [[Fesse]] [[Gules]], in [[Chief]] two martletts respecting each other--DAUBENE. Monsire de FENWIKE, [[Port]] d'[[Argent]], [[Chief]] [[Gules]], a vj merletts de l'une et l'autre[i.e. counterchanged]--Ibid.
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Martlet)*

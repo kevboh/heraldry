@@ -1,0 +1,6 @@
+# Sling
+
+The [[Ancient]] means for hurling missiles against the enemy(called also a swepe) occurs in one or two coats of [[Arms]], though not in any [[Ancient]] ones, so far as has been observed. The [[Sling]] , or [[Staff]]-[[Sling]], is represented as in the margin. The [[Sweep]] (more correctly spelt swepe) is used as if synonymous. It is, however, the same as the [[Balista]] , and is so blazoned in one coat; it is a more formidable engine of warfare, similar to the catapult or [[Mangonel]], whence in one case the play on the name. [[Sable]], a [[Staff]]-[[Sling]] in [[Bend]] between two pheons [[Argent]]--CAWARDEN, or CARDEN, co. Cheshire and Hereford. [[Gules]], a [[Sling]] or [[[[Hand]]-[[Bow]]]] between two broad arrows [[Argent]]--CAWARDEN, co. Stafford. [[Argent]], a [[Sweep]](or [[Sling]]) [[Azure]] charged with a stone or--MAGNALL. [[Argent]], on a [[Mount]] [[Vert]] a [[Balista]] [[Azure]] charged with a stone [[Proper]], a [[Chief]] per [[Fesse]] [[Embattled]] or and [[Gules]]--MAGNALL, Manchester and London; granted 1765.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Sling)*

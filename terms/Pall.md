@@ -1,0 +1,15 @@
+# Pall
+
+![CANTERBURY-CHICHELE.](images/Pall_29b38e9e.gif)
+
+(fr. [[Pairle]], which is also occasionally used by English heralds)
+
+1. As a [[Charge]] it represents an ecclesiastical vestment known as the pallium, and symbolical of Archiepiscopal authority, e.g. the [[Pall]] was sent by Pope Gregory to Augustine in 601; see Beda, Bk. I. [[Cap]].
+29. Also to Abp. Justus in 624; Ibid., Bk. II. [[Cap]].
+8. In the East, however, it occurs as an episcopal ornament. When borne as a [[Charge]] , e.g. in the [[Arms]] of archbishops, the lower end is always [[Couped]] and [[Fringed]]. [[Azure]], a [[Pastoral [[Staff]]]] in [[Pale]] or, ensigned with a [[Cross]] [[Pattée]] [[Argent]] [[Surmounted by]] a [[Pall]] of the last, [[Edged]] and [[Fringed]] of the second, charged with four crosses [[Pattée]] fitchée [[Sable]]--The Archiepiscopal See of CANTERBURY. Impaled with [[Argent]], a [[Chevron]] between three cinquefoils [[Gules]]--Henry CHICHELEY, Archbishop of Canterbury, 1414-43. [[Sable]], a [[Cross]] [[Argent]] in the [[Dexter]] [[Chief]] the archiepiscopal [[Pall]] [[Proper]]--Benedictine [[Abbey]] of St.Augustin at CANTERBURY. [[Argent]], a [[Bishop]]'s [[Pall]] [[Sable]]; in [[Chief]] a [[Stag]]'s [[Head]] [[Erased]] [[Gules]]--CUNNINGHAME, [[Scotland]]. Similar insignia to those borne by the See of CANTERBURY were formerly borne by the See of YORK, but with the [[Field]] [[Gules]] . Those of ARMAGH are the same as Canterbury, and those of DUBLIN have one more [[Cross]].
+2. As a sub-ordinary the [[Pall]] may be described as a figure of the shape of the letter Y . All three [[Arms]] are to be drawn [[Throughout]]. The figure with the three [[Arms]] [[Couped]] and pointed would be blazoned as the Shakefork , q.v. [[Argent]], a [[Pall]] [[Sable]]; on a [[Chief]] or, a [[Dragon]] [[Passant]] [[Gules]], between two chaplets of the last leaved [[Vert]]--SHERIFFE, London,
+1761. A [[Pall]] is but rarely subject to modification like the [[Ordinaries]] . In one case it is [[Reversed]] in another [[Patonce]]. The term [[Cross]] [[Pall]] also occurs which cannot be a [[Cross]] at all, but is supposed to mean merely the [[Pall]] used as a subordinary, that is with the members drawn [[Throughout]]. [[Gules]], a [[Pall]] [[Reversed]] [[Ermine]]--KELVERDON, or KELDON, Essex. [[Gules]], a [[Pall]][ending in points] [[Patonce]] between three estoiles [[Argent]]--HARROLD. [[Gules]], a [[Cross]] [[Pall]], [[Argent]]--DEYCHETER, Germany. The terms per [[Pall]] and in [[Pall]] also occur, but they are written with the French form per [[Pairle]] and in [[Pairle]]. Per [[Pairle]] [[Reversed]] or [[Gules]] and [[Ermine]] [[Over all]] a [[Tau]] [[Azure]]--LYLSEY, Harl. MS. 1386, fo.
+66. [[Gules]], three swords in [[Pairle]] hilts meeting in the centre [[Argent]]--BRISAC.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Pall)*

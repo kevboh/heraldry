@@ -1,0 +1,6 @@
+# Saw
+
+This [[Device]] is rare; an example of a framed [[Saw]] has already been noted as borne by the company of FANMAKERS. (See [[Fan]] .) One also occurs in the [[Crest]] of HAMILTON. A handsaw is blazoned on one [[Coat of [[Arms]]]], and a crooked [[Saw]] is sometimes so blazoned on another. Out of a ducal [[Coronet]] an [[Oak]]-[[Tree]] [[Fructed]] [[Proper]], cut through the main [[Stem]] by a framesaw [[Proper]], the [[Frame]] or--[[Crest]] of HAMILTON, [[Duke]] of Hamilton and Brandon. [[Argent]], a [[Chevron]] [[Engrailed]] [[Gules]] between in [[Chief]] two escallops of the last, and in [[Base]] a handsaw palewise [[Azure]] handle or--SAWERS, [[Scotland]]. Or, within a double [[Tressure]] [[Flory]] counterflory with [[Fleur-de-[[Lis]]]] [[Sable]] a [[Lion]] [[Rampant]] of the second, holding in his [[Dexter]] [[Paw]] a crooked [[Saw]] [[Proper]][otherwise a [[Sabre]]]--MAC CAUSLAND, Strabane, [[Ireland]].
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Saw)*

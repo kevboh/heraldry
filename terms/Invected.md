@@ -1,0 +1,6 @@
+# Invected
+
+Invecked, [[Envecked]], or invecqued: the reverse of [[Engrailed]], the points being turned inwards. Although [[Engrailed]] occurs frequently in [[Ancient]] [[Rolls]] of [[Arms]], no case has been observed of [[Invected]], and, indeed, it is somewhat rare in modern [[Arms]], and it is doubtful if it occurs in French [[Arms]]. [[Gules]], a [[Pale]] [[Invected]] [[Argent]]--VECK, [[Scotland]]. [[Ermine]], a [[Fesse]] invecked [[Azure]] between two bees [[Volant]] in [[Chief]] [[Proper]], and a [[Damask]] [[Rose]] in [[Base]] [[Gules]] [[Barbed]] [[Vert]]--KEET, Canterbury. Or, two bars [[Invected]] above and [[Engrailed]] below [[Gules]]--BOXLE. [[Argent]], a [[Fesse]] [[Azure]] [[Voided]] invecked of the [[Field]]; in [[Chief]] a [[Martlet]] [[Sable]]--WIGGON. [[Argent]], two bendlets invecked [[Sable]]; a [[Mullet]] in the [[Sinister]] [[Chief]] [[Point]] for difference--RADCLIFFE, [Somerset [[Herald]], 1543]. Or, three bars [[Azure]], [[Over all]] a [[Saltire]] counterchanged within a [[Bordure]] invecked [[Gules]]--DIPFORD, London.
+
+---
+*Source: [Parker's Glossary, Page I](https://www.heraldsnet.org/saitou/parker/Jpglossi.htm#Invected)*

@@ -1,0 +1,6 @@
+# Clothiers' implements
+
+The [[Habick]] was a tool used for holding the [[Cloth]] [[Firm]] whilst it was operated on by the [[Teazel]] or other instrument. The [[Word]] is probably a corruption of the 'habiting [[Hook]],' and it is represented on the [[Arms]] of the Company, as shewn in the margin. The [[Teazel]] is referred to elsewhere, under [[Thistle]] . The [[Shears]] for cropping the [[Pile]] or nap for rendering the surface smooth will be found under the implements of Weavers. The [[Preen]] appears to be an instrument which was used for much the same purpose as the [[Teazel]] . It does not, however, occur in the insignia of any of the companies, but it is found in the [[Arms]] of a private person, where it seems to have been chosen for the sake of the name. [[Azure]], a [[Preen]] or--PREENER. [[Sable]], a [[Chevron]] [[Ermine]] between two habicks in [[Chief]] [[Argent]] and a [[Teazel]] in [[Base]] [[Slipped]] or--CLOTHWORKERS' Company, London[originally incorporated 1482, by the style of the Fraternity of the [[Assumption]] of the Blessed [[Virgin]] of the Sheermen of London; confirmed in 1528, but incorporated as Clothworkers' Company by Queen Elizabeth: [[Arms]] granted 1530].
+
+---
+*Source: [Parker's Glossary, Page C](https://www.heraldsnet.org/saitou/parker/Jpglossc.htm#Clothiers' implements)*

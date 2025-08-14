@@ -1,0 +1,8 @@
+# Barrulet
+
+![WACE.](images/Barrulet_751aa254.gif)
+
+Barrelet, or Bracelet, and Barruly. The [[Barrulet]] is a [[Diminutive]] of the [[Bar]] , of which it is one-fourth, that is to say, a twentieth part of the [[Field]]; the [[Closet]] being one half of the [[Bar]]. It is never borne singly. [[Argent]], four barrulets [[Gules]]; on a [[Canton]] of the second a [[Mullet]] of six points of the first--WACE. [[Azure]], six barrulets [[Gemel]][=12 barrulets] and a [[Chief]] or--MENELL, York. [[Argent]], seven barrulets [[Gemel]] [[Azure]][=14 barrulets]--INGERSALEM. [[Sable]], eight barrulets [[Gemel]][=16 barrulets] and a [[Canton]] or on two bars [[Azure]], as many barrulets dancetty [[Argent]]. A [[Chief]] [[Indented]] of the second--SAWBRID, [[[Indented]] [[Argent]]--BUCKTIN, York.] Beyond this the term barruly[or barruletty, fr. burellé, old fr. burlé] is used by some writers is describing a [[Field]] horizontally divided into ten or any higher even number of equal parts; practically, however, the term [[Barry]] might be used in most cases. Patrik de CHAURCY, burele d'[[Argent]] et de [[Goules]]--[[Roll]], temp. [[Hen]]. III. Le Counte DE LA MARCHE, burule de une menue burlure dargent et de azur--Another [[Roll]], temp. [[Hen]]. III. Sire Robert de ESTOTEVILE, burlee de [[Argent]] e de [[Goules]] a un [[Lion]] rampand de [[Sable]]--[[Roll]], temp. ED. II.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Barrulet)*

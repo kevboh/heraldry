@@ -1,0 +1,6 @@
+# Hank
+
+Hanks of [[Cotton]], of [[Silk]], and of bowstrings are found in [[Heraldry]]. The [[Cotton]]-[[Hank]] is the most frequent, and it occurs in the [[Arms]] of very many families of the name of [[Cotton]] . An example of hanks of [[Silk]] will be found under that term, and one of bowstrings is given below. The position of the [[Hank]] is usually [[Upright]], as shewn in the margin. [[Azure]], a [[Chevron]] between three hanks of [[Cotton]] [[Erect]] [[Argent]]--Hugh [[Cotton]], co. Stafford. [[Azure]], three [[Cotton]]-hanks [[Argent]]--[[Cotton]], Combermere. [[Argent]], three bars [[Sable]], [[Over all]] as many [[Cotton]]-hanks or--[[Cotton]]. [[Barry]] of six [[Argent]] and [[Sable]], three [[Cotton]]-hanks or--HAYWOOD. [[Azure]], on a [[Fesse]] [[Argent]] between a [[[[Bee]]-hive]], surrounded by bees [[Volant]] in [[Chief]], and in [[Base]] a [[Mill]]-[[Wheel]] or, a [[Hank]] of [[Cotton]] of the [[Field]] between two roses [[Gules]] [[Barbed]] and [[Seeded]] [[Proper]]--CALRON, co. Lancaster. [[Azure]], a [[Hank]] or knot of bowstrings in [[Pale]] or; on a [[Chief]] [[Argent]] three bows--[[Long]] BOWSTRING MAKERS' Company, London.
+
+---
+*Source: [Parker's Glossary, Page H](https://www.heraldsnet.org/saitou/parker/Jpglossh.htm#Hank)*

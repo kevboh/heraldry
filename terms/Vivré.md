@@ -1,0 +1,6 @@
+# Vivré
+
+A French term(not in any way connected with the previous term) applied to the [[Fesse]] , [[Bend]] , &c. It is practically equivalent to dancetty, except that the indentations are more open, i.e. the lines forming them produce right [[Angles]], instead of the acute [[Angles]] which are usually represented in the drawing of [[Indented]] or dancetty. The illustration of the [[Arms]] of FITZ-JOCELYNE, given under the latter [[Word]], has by chance been drawn according to the French form [[Vivré]], and the difference will at once be seen by a comparison of this with the illustration of the [[Arms]] of VAVASOUR given on the same page. When applied to the [[Bend]] or [[Chevron]], the appearance of rectangular [[Steps]] is produced. D'or, a la [[Fasce]] vivrée d'azur, accompagnée de trois alérions de [[Sable]] 2 et 1--SEIGNEURET, Orléanais. De gueules, à la [[Fasce]] d'or, au chef [[Vivré]] du meme--JAUCHE, Brabant. D'or, à la [[Bande]] vivrée d'azur--LA BAUME MONTREVEL, Bresse. De gueules, au [[Chevron]] d'[[Argent]], chargé d'un [[Chevron]] [[Vivré]] de [[Sable]] accompagné de trois croissants d'or--DE LA GRANGE-TRIANON.
+
+---
+*Source: [Parker's Glossary, Page V](https://www.heraldsnet.org/saitou/parker/Jpglossv.htm#Vivre)*

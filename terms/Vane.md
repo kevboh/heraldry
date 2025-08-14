@@ -1,0 +1,8 @@
+# Vane
+
+(1) a Weather-[[Cock]], (fr. girouette): this [[Device]] by itself seems to occur only in one [[Coat of [[Arms]]]]; but castles and towers are sometimes blazoned as [[Bearing]] vanes, e.g. in the insignia of EDINBURGH. (See under [[Castle]] .) As regards the [[Arms]] ascribed to a Lord Mayor of London in the twelfth century, they are probably of sixteenth-century invention, though not unlike earlier Merchants' marks. In Stow's Survey the weather-cocks are drawn like the figure in the margin. [[Gules]], on a [[Saltire]] [[Argent]], between four weather-cocks(the [[Supporters]] and vanes of the second, the [[Cross]] crosslets or) five martlets of the [[Field]]--[[Arms]] ascribed to Henry FITZ-ALWYN, first Mayor of London, and Roger FITZ-ALWYN, his successor. Per [[Fesse]] [[Sable]] and [[Azure]], a [[Castle]] with four towers, the [[Gate]] [[Displayed]] [[Argent]]; on each [[Tower]] a [[Vane]] or--RAWSON. [[Gules]], a [[Castle]] with two towers or, [[Embattled]] and [[Masoned]] [[Sable]], [[Adorned]] with four vanes [[Argent]]--CHASTELANI, [[France]]. [De gueules, au chateau à deux tours d'or moconné de [[Sable]]--CASTELLANI, Provence.] D'azur, à un château sommé, de trois tours, pavillonnées et girouettées d'[[Argent]], le tout maçonné de [[Sable]]--CHASTELAIN DE SERTINES.
+
+2. A Winnowing basket . See [[Basket]]
+
+---
+*Source: [Parker's Glossary, Page V](https://www.heraldsnet.org/saitou/parker/Jpglossv.htm#Vane)*

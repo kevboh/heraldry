@@ -1,0 +1,8 @@
+# Barnacle
+
+![WYATT.](images/Barnacle_4837f0d7.gif)
+
+Or [[Horse]]-[[Barnacle]]: generally spoken of as a [[Pair]] of barnacles , and in a [[Roll]] of Henry III. called [[Breys]] , is supposed to represent at instrument used by farriers(fr. [[Morailles]]) to curb unruly horses. It is occasionally borne extended, that is, horizontally. With the French heralds this [[Charge]] has caused much discussion. There broyes are borne by the family of BROYES(as [[Well]] as by that of JOINVILLE and GOY), and have been supposed to be respectively architectural festoons, instruments for torture of criminals, hemp crushers, as [[Well]] as the meaning given above. [[Gules]], a [[Barnacle]] [[Argent]]--WYATT, Kent. [[Argent]], three [[Pair]] of barnacles, [[Expanded]] in [[Pale]] [[Sable]]--BRAY, Cornwall. [[Argent]], four bars [[Wavy]] [[Azure]] on a [[Chief]] [[Gules]], three [[Pair]] of barnacles or--SMITH, Suffolk. The most celebrated instance of the [[Barnacle]] [[Expanded]] is the coat of the illustrious French family of Joinville, or as the English called it, Geneville. Geoffrey de GENEVILE d'[[Azure]], a trois [[Breys]] d'or au cheif d'ermyne ung demy [[Lion]] de [[Goules]]--[[Roll]] temp. [[Hen]]. III. Simon de GENEVILL a trois [[Breys]] d'or, au [[Chief]] d'[[Argent]] ung [[Demi]]-[[Lion]] de [[Goules]]--Ibid.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Barnacle)*

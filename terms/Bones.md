@@ -1,0 +1,9 @@
+# Bones
+
+![NEWTON.](images/Bones_42b36bd4.gif)
+![BOLTER.](images/Bones_84460f8c.gif)
+
+It is singular that human [[Bones]] should be so frequently chosen as devices for coats of [[Arms]] , and it will be found that they are separated into varieties in the blazoning, though probably the shank bone, thigh bone, and [[Leg]] bone are generally intended for the same, viz. the femur. By the shin bone is probably meant the tibia. [[Sable]], two shin-[[Bones]] in [[Saltire]], [[Proper]], the [[Sinister]] [[Surmounted by]] the [[Dexter]]--NEWTON. [Another [[Branch]] of the family appears to [[Bear]] the [[Sinister]] uppermost.] [[Sable]], a shin-bone in [[Pale]], [[Proper]], surmounted of another in [[Fesse]]--BAYNES, Cumb. [The family seem to have borne originally a [[Saltire]].] [[Sable]], two shank-[[Bones]] in [[Cross]], that in [[Pale]] surmounting the one in [[Fesse]] [[Argent]]--BAINES, York. Or three broken shank-[[Bones]] fesswise in [[Pale]] [[Gules]]--DE COSTA. So far as has been observed in all cases the [[Bones]] are intended for human [[Bones]]. The [[Human [[Skull]]]] , or [[Death's [[Head]]]] , also is borne, but not frequently. The [[Jaw-bone]] also occurs occasionally. [[Argent]], on a [[Chevron]] [[Gules]], three human skulls of the first--BOLTER. [[Sable]], a [[Chevron]] between three human skulls [[Argent]]--BOULTER. [[Paly]] of six, or and [[Gules]], a [[Jaw-bone]] in [[Pale]] [[Azure]]--DAMBOYS. In [[Achievements]] a [[Skull]] is sometimes placed over the [[Shield]] instead of the [[Crest]] , to signify that the deceased is the last of his line.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Bones)*

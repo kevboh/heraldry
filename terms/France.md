@@ -1,0 +1,6 @@
+# France
+
+Fleurs-de-[[Lis]] have [[Long]] been the distinctive bearings of the kingdom of [[France]], and it is to the almost constant wars between that country and our own that its frequent use in English armory is to be attributed. From the time of [[King]] Charles V., 1364-80, the royal insignia of [[France]] had but three fleurs-de-[[Lis]] or. Before his time the [[Escutcheon]] was [[Semé]] de [[Lis]], which [[Bearing]] was probably assumed by [[King]] Louis(Loys) VII., 1137-80, in allusion to his name. The [[Label]] of [[France]] is a frequent expression occuring in old genealogical works; it may signify a [[Label]] [[Azure]] [[Semé]] of [[Fleur-de-[[Lis]]]] [[Gold]] , or charged with three fleurs-de-[[Lis]], or again, with three fleurs-de-[[Lis]] upon each of the five points. D'[[Azure]], [[Semé]] le [[Lis]] d'or--[[Ancient]] [[Arms]] of [[France]]. D'[[Azure]] a trois fleurs-de-[[Lis]] d'or--Later [[Arms]] of [[France]]. De [[France]], au [[Lambel]] de trois pendants d'[[Argent]]--Ducs d'ORLEANS. [[England]], a [[Label]] of five points [[Azure]], each charged with three fleurs-de-[[Lis]] or--Edmund PLANTAGENET, [surmounted Crouchback, [[Earl]] of Lancaster, &c., second son of [[Hen]]. III.]
+
+---
+*Source: [Parker's Glossary, Page F](https://www.heraldsnet.org/saitou/parker/Jpglossf.htm#France)*

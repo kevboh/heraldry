@@ -1,0 +1,12 @@
+# Parrot
+
+![BP.SENHOUSE.](images/Parrot_8b7e8fb0.gif)
+
+(fr. perroquet)
+
+Is found in a few modern [[Arms]], but the more usual term is the old name [[Popinjay]] or [[Papegay]], (fr. Papegaut, ital. Papagallo): the [[Parrot]] when blazoned [[Proper]] should be [[Vert]] , [[Beaked]] and [[Membered]] [[Gules]]. The old form papegai occurs very frequently in the old [[Rolls]] of [[Arms]] from [[Hen]] III. onwards. One coat bears [[Wood]] wallises, by which some consider parrots to be meant, but possibly doves. In one case the [[Wings]] only occur. Per [[Pale]] [[Argent]] and [[Gules]], in the [[Dexter]] [[Fesse]] [[Point]] a [[Parrot]] [[Russet]] [[Beaked]] and [[Legged]] or--SENHOUSE, Cumberland[also Richard SENHOUSE, Bp. of Carlisle, 1624-26]. Richard le FITZ MARMADUKE, de [[Goules]], ung fece et troys papegeyes d'[[Argent]] a ung baston d'[[Azure]] sur tout--[[Roll]], temp. [[Hen]]. III. Sire Richard FITZ MARMADUKE, de [[Goules]], a une [[Fesse]] e iij papingais de [[Argent]] e un baston de [[Azure]]--[[Roll]], temp. ED. II. Sire Johan FIZ MARMADUC, de [[Goules]], a une [[Fesse]] e iij papingays de [[Argent]]--Ibid. Marmaduk de TWENGE, d'[[Argent]], a trois papegayes de [[Vert]] ung fece de [[Goules]]--[[Roll]], temp. [[Hen]]. III. Sire Marmaduc de TUENGE, de [[Argent]], a une [[Fesse]] de [[Goules]] e iij papingais de [[Vert]]--[[Roll]], temp. ED. II. Monsire de THWENGE, [[Port]] d'[[Argent]], a une fes de [[Gules]] entre trois popageis [[Vert]]--[[Roll]], temp. ED. III. Sire Robert de LOMELEYE, de [[Goules]], a une [[Fesse]] e iij papingais de [[Argent]]; en la [[Fesse]] iij moles de [[Sable]]--[[Roll]], temp. ED. II. [[Argent]], a [[Fesse]] [[Gules]] between three parrots [[Proper]], [[Gorged]] with collars of the second--LUMLEY, Middlesex; and co. York. Or, a [[Parrot]] [[Close]] [[Vert]], [[Legged]] [[Gules]]--POYNER, co. Salop. Or, three parroquets [[Vert]]--CHAUNCELER, Brafferton, co. Durham. D'[[Argent]], à trois perroquets de [[Sinople]] becqués et membrés de gueules--CHAMPS, Normandie. [[Azure]], two chevrons or between three [[Wood]] wallises[? doves] [[Proper]]--PINFOLD, Dunstable, co. Bedford; granted
+
+1601. [[Argent]], on a [[Fesse]] [[Engrailed]] [[Gules]] between three [[Parrot]]'s [[Wings]] [[Expanded]] and [[Addorsed]] [[Azure]] as many bezants each charged with a [[Parrot]]'s [[Head]] [[Erased]] [[Sable]]--[[George]].
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Parrot)*

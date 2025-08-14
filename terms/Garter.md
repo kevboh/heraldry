@@ -1,0 +1,6 @@
+# Garter
+
+The [[Garter]], as represented around the [[Escutcheon]] of a knight of that order, but usually without the [[Motto]] . It occurs as a [[Charge]] in the official insignia of the [[King]] of [[Arms]] so named. An ordinary [[Garter]] also occurs, as does the [[Demi]]-[[Garter]], or lower half of the same, which is called 'the [[Perclose]] of a [[Demi]]-[[Garter]], buckled and [[Nowed]].' [[Azure]], a [[Boar]]'s [[Head]] [[Couped]], over which a knot within a [[Garter]] all or--NEWTON. Per [[Fesse]] [[Gules]] and [[Azure]], a [[Man]]'s [[Garter]] fessewise [[Argent]], [[Fimbriated]] and buckled in the centre or, between in [[Chief]] a [[Rosary]] and in [[Base]] three bells of the last--BEADNELL. [[Sable]], a [[Man]]'s [[Garter]] buckled in [[Orle]] .... between three [[Square]] buckled, tongues [[Erect]] or--BOCKLAND. [[Argent]], three [[Demi]]-garters [[Azure]], buckled and [[Garnished]] or--Peter NARBORNE, Granted by [[King]] Henry VII. [[Garter]] , or Gartier, is occasionally applied to the [[Bendlet]] . Vairy, a [[Garter]][i.e. [[Bendlet]]] [[Gules]]--HEBMINES, [[France]]. [[Garter]] , [[King]] of [[Arms]] . See Heralds [[Garter]] , Order of the. See Knighthood
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Garter)*

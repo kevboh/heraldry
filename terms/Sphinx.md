@@ -1,0 +1,11 @@
+# Sphinx
+
+(fr. [[Sphinx]])
+
+Is a monstrosity of Egyptian origin, composed of the [[Head]] and breast of a [[Woman]], the body of a [[Lion]], and the [[Wings]] of an [[Eagle]]. It is more often used as a [[Crest]] than in coats of [[Arms]]. [[Argent]], on a [[Fesse]] [[Engrailed]] [[Azure]] three mullets of the [[Field]], in [[Chief]] a [[Sphinx]] [[Proper]], all within a [[Bordure]] [[Engrailed]] [[Gules]]--MOORE[as borne by Sir [[John]] Moore, K.B., the hero of Corunna]. [[Gules]], three bars or, on a [[Bend]] [[Ermine]] a [[Sphinx]] between two wreaths of [[Laurel]] [[Proper]]; on a [[Chief]] [[Embattled]], a view of a fortified [[Town]] with the [[Word]] ACRE thereunder--CAMERON, co. Argyll. [[Ermine]], on a [[Fesse]] [[Engrailed]] [[Azure]] three fleurs-de-[[Lis]] or; in [[Chief]] two branches of [[Palm]] in [[Saltire]] [[Vert]]; in [[Base]] a [[Sphinx]] [[Couchant]] [[Proper]]--BERRY, Catton, Norfolk; extinct Baronetcy, created
+
+1806. [[Harpy]] , (fr. harpie): an imaginary creature represented as a [[Vulture]] with the [[Head]] and breast of a [[Woman]]. [[Vert]], a [[Fesse]] [[Engrailed]] [[Argent]] surmounted of another [[Gules]] between three harpies of the second [[Crined]] or--MOODY, co. Wilts; Baronetcy,
+1621. [[Azure]], a [[Harpy]] [[Displayed]], [[Crined]], crowned and [[Armed]] or--Given as the Insignia of NUREMBURG. [Guillim, ed. 1632, p. 263.] De gueules, [[Semé]] de fleurs-de-[[Lis]] d'[[Argent]] à une harpie de [[Même]]--CALOIS DE MESVILLE. Allied to the [[Harpy]] is a [[Badge]] which is found sometimes carved on stonework during the reign of Richard III., and is usually attributed to this [[King]]. It is supposed, however, to represent a [[Falcon]], not a [[Vulture]], with the [[Head]] of a [[Woman]] . The [[Chimera]] is said to have the face of a maiden, the mane and legs of a [[Lion]], the body of a [[Goat]], and the [[Tail]] of a [[Dragon]], but is only used as a [[Crest]] .
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Sphinx)*

@@ -1,0 +1,10 @@
+# Tiger
+
+![LOVE.](images/Tiger_41a6eb04.gif)
+
+Thus beast, as drawn by [[Ancient]] painters, is now often called the heraldic [[Tiger]], as distinguished from the natural. Such distinctions of course are not real, since the old heralds drew the [[Tiger]] as they did many animals, conventionally. The heraldic form of the [[Tiger]] is shewn in the margin. The [[Tiger]] looking into a [[Mirror]](q.v.) is a very remarkable [[Bearing]]. Amongst other extraordinary ideas which our ancestors entertained respecting strange animals was this-that in order to rob the tigress of her young, it was only necessary to lay mirrors in her way, in which she would stop to look at her own image, and thereby give the robbers time to escape. Tigers' heads and [[Faces]] also occur. [[Vert]], a heraldic [[Tiger]][possibly a [[Wolf]], i.e. loup] [[Passant]] or mane and tuft of the [[Tail]] [[Argent]]--LOVE, co. Norfolk; granted
+
+1663. [[Argent]], a [[Tiger]] [[Rampant]] [[Collared]] and chained or--O'HALIE. Or, a [[Tiger]] [[Passant]] [[Gules]]--LUTWYCHE, Salop. [[Gules]], a [[Chevron]] [[Argent]], between three tigers, [[Regardant]][into mirrors] of the second--BUTLER of Calais. Per [[Fesse]] [[Ermine]] and [[Sable]] a heraldic [[Tiger]] [[Argent]], in [[Chief]] two mascles of the second--DANIELS, Lymington, co. Hants. [[Vert]], within two bars [[Ermine]] between two heraldic tigers [[Passant]], one in [[Chief]] and one in [[Base]] or, three garbs of the last--MINTON, Stoke-upon-Trent, co. Stafford. Or, two bars [[Gemel]] [[Gules]] between three [[Tiger]]'s heads[otherwise [[Boar]]'s heads] [[Sable]], [[Two and one]]--JENKINSON. [[Sable]], a [[Lion]] [[Rampant]] [[Regardant]] [[Argent]], on a [[Chief]] [[Embattled]] or a [[Sword]] [[Erect]] [[Proper]], [[Hilt]] and [[Pomel]] [[Gold]], [[Enfiled]] with an eastern [[Crown]] [[Gules]], between two[natural] [[Tiger]]'s [[Faces]] also [[Proper]]--FLOYD.
+
+---
+*Source: [Parker's Glossary, Page T](https://www.heraldsnet.org/saitou/parker/Jpglosst.htm#Tiger)*

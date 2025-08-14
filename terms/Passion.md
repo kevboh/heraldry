@@ -1,0 +1,9 @@
+# Passion
+
+Implements of the: so many coats of [[Arms]] were connected directly or indirectly with religious institutions, that it is not surprising that the Implements of the [[Passion]] were pressed into the service of [[Heraldry]]. The most frequent, however, are the [[Passion]] [[Nails]](fr. clous de la [[Passion]]): they are generally drawn [[Square]] and with a pyramidical [[Head]]. The [[Cross]] of [[Calvary]] has already been referred to, §15. In carvings, both in [[Wood]] and stone, the Implements of the [[Passion]] are very frequently represented on shields, but as religious, not heraldic, symbols. It may be added that some heralds have gone so far as to ascribe coat-[[Armour]] to our Lord, in which all the various implements of the [[Passion]] are pourtrayed. But such in an instance only of the abuse of [[Heraldry]], not its use. .... a [[Cross]] between the instruments of the [[Passion]]--[[Seal]] of Philip de REPINGDON, [[Bishop]] of Lincoln, 1405-20. [[Argent]], three [[Passion]] [[Nails]] [[Gules]] meeting in [[Point]]--WISHART, Brechin, [[Scotland]]. [[Argent]], three [[Passion]] [[Nails]] pileways in [[Point]] [[Embrued]]--Robert GUOTHART, M.D.,
+
+1750. [[Sable]], two bars [[Argent]], on a [[Canton]] of the second a garb between four [[Passion]] [[Nails]] or--DEDWOOD. [[Gules]], a [[Lion]] [[Rampant]] [[Argent]] within an [[Orle]] of eight [[Passion]](or [[Calvary]]) [[Nails]] or--BREEDON,
+1783. [[Argent]], nine [[Passion]] [[Nails]] [[Sable]] meeting in [[Point]] in threes, two, and one--TONYN. D'[[Argent]], à trois clous de la [[Passion]], deux en chef et un en pointe--GONANDOUR, Bretagne.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Passion)*

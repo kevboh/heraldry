@@ -1,0 +1,6 @@
+# Gilly-flower
+
+Gillofer, or [[July-flower]], (fr. Girofre): this flower, resembling a [[Pink]] or [[Carnation]] in form, and of a bright crimson colour, occurs more frequently than might have been expected. The gilly-[[Flowers]] so blazoned in the insignia of OUR LADY'S INN, London, were no boubt originally lilies. See Lilypot [[Argent]], three gilly-[[Flowers]] [[Slipped]] [[Proper]]--JORNEY. Or, on a [[Chevron]] [[Azure]], between three gilly-[[Flowers]] [[Gules]], [[Slipped]] [[Vert]], a [[Maiden's [[Head]]]] of the first ducally crowned of the third; on a [[Chief]] [[Sable]] a [[Hawk]]'s [[Lure]] double-[[Stringed]] or, between two falcons [[Argent]], [[Beaked]] and [[Legged]] of the last--JEWEL, Bp. of Salisbury, 1560-71. [[Argent]], on a [[Bend]] [[Argent]] three gilly-[[Flowers]] [[Proper]]--WADE, co. York. [[Argent]], a [[Chevron]] [[Gules]] between three gilli-[[Flowers]] [[Azure]]--BOTHELL. [[Argent]], a [[Chevron]] [[Sable]] between three gilli-[[Flowers]] [[Proper]][elsewhere pinks]--Thos. PACE, alias SKEVINGTON, Bp. of Bangor, 1510-33. Borne also by the families of SPURLING, DE LISLE, [[Liston]], LIVINGSTON and SEMPLE.
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Gilly flower)*

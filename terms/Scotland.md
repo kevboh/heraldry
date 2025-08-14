@@ -1,0 +1,8 @@
+# Scotland
+
+![Crest of Scotland.](images/Scotland_9064e110.gif)
+
+Insignia of: the heraldic insignia of this [[Ancient]] kingdom are mythically said to have been assumed by FERGUS I., who is supposed to have reigned from A.D. 403 to 419, viz. Or, a [[Lion]] [[Rampant]] [[Gules]]--[[Scotland]]. The [[Lion]] first appears distinctly upon the [[Seal]] of Alexander II., 1214-49, but whence derived, or whether then first assumed, it is impossible to say. Afterwards the [[Lion]] was surrounded by a double [[Tressure]]. The parliament of James III. in 1471, "ordanit that in tyme to cum thar suld be na double trezor about his armys, bot that he suld ber hale armys of the lyoun, without ony mur." Notwithstanding this enactment, the double [[Tressure]] is [[Still]] a prominent part of the [[Arms]] of [[Scotland]]. The [[Arms]] are now blazoned as follows:-- Or, a [[Lion]] [[Rampant]] within a double [[Tressure]], [[Flory]] counterflory [[Gules]]. The [[Crest]][Upon an imperial [[Crown]] [[Proper]].] A [[Lion]] [[Sejant]] affronté [[Gules]], imperially crowned or, holding in his [[Dexter]] [[Paw]] a [[Sceptre]], and in his [[Sinister]] a [[Sword]][both [[Proper]]]. [[Supporters]]. Two unicorns [[Argent]], [[Gorged]] with a royal [[Coronet]] and chained or. The double [[Tressure]] is sometimes referred to as the [[Bordure]] of [[Scotland]] .
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Scotland)*

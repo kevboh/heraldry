@@ -1,0 +1,8 @@
+# Enveloped
+
+![Enveloped.](images/Enveloped_281bdd64.gif)
+
+[[Enwrapped]], entwisted, [[Entwined]], [[Environed]](fr. environné), [[Entoured]](fr. entouré), are all terms used in blazoning with much the same signification. [[Enveloped]] and [[Enwrapped]] are used when any [[Charge]] is entwisted or [[Entwined]] about something else, e.g. of boys' heads , (q.v.) when [[Enveloped]] about the neck by a [[Snake]]. Or, a pillar [[Sable]] [[Enwrapped]] with an adder [[Argent]]--MYNTER. [[Sable]], a [[Crosier]] in [[Pale]] [[Entwined]] with a ribbon between two coronets ... S.Benet's [[Abbey]], HULME. [[Azure]], three [[Boy]]'s heads [[Affronty]] [[Couped]] at the shoulders [[Proper]], [[Armed]] or, each [[Enveloped]](or [[Enwrapped]]) about the neck with a [[Snake]] [[Vert]]--VAUGHAN, [[Wales]]. [[Environed]] is more frequently applied when the [[Charge]] is surrounded by wreaths, and [[Entoured]], perhaps, when other charges are placed around in [[Orle]]: also used of a [[Shield]] which is decorated with branches . [[Azure]], an [[Annulet]] environing a [[Barrulet]], between two bars, and in [[Chief]] a [[Cross]] patty fitchy or--HOLTE. [[Sable]], an [[Annulet]] environing a [[Crosier]], the [[Foot]] [[Enwrapped]] by a [[Snake]]; in [[Chief]] two coronets [[Argent]]--Benedictine [[Abbey]], BARDNEY, co. Lincoln.
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Enveloped)*

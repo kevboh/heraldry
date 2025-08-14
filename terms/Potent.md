@@ -1,0 +1,12 @@
+# Potent
+
+![Potent counter-potent.](images/Potent_f2bc27d9.gif)
+
+This was the name anciently given to a [[Crutch]] , or walking [[Staff]]. Thus Chaucer, in his description of 'Elde,' that is, old age, says,-- "So olde she was, that she ne went A fote, but it were by [[Potent]]." In English [[Blazon]] the term Pilgrim's [[Crutch]] , q.v., is more frequently used than [[Crutch]], but in some French [[Arms]] the [[Word]] [[Potent]] seems to be used in this sense, or perhaps for a [[Tau]] cross. [[Argent]], three bars [[Gules]]; [[Over all]] a [[Crutch]] in [[[[Bend]] [[Sinister]]]] or--Gilbertson Priory at MALTON, co. York. D'or, à trois potences de gueules--MARCHALACH, Bretagne.
+
+1. The term is most frequently used in connection with the Cross , where the four [[Arms]] end in a [[Crutch]]-like form. See [[Cross]] [[Potent]] , §31.
+2. But it also gives its name to one of the heraldic [[Furs]], composed of any [[Metal]] and colour; this is, however, usually blazoned [[Potent]] [[Counter]]-[[Potent]]. See writers call it Vairy cuppy, Vairy tassy, and Meirré, and there is every reason to believe that it is nothing but an accidental variety of [[Vair]], q.v., with fanciful names given to it. [[Potent]] [[Counter]] [[Potent]], [[Argent]] and [[Sable]], a [[Bend]] [[Gules]]--MANCHESTER, co. Stafford. [[Potent]] [[Counter]] [[Potent]], [[Gules]] and [[Argent]], a [[Chevron]] or--AMOS or AMES. [[Azure]], a [[Chevron]] [[Potent]] [[Counter]] [[Potent]] or and [[Gules]] between three ewers with handles of the second--BUREAU.
+3. The term [[Potent]] is also applied to the edge of an ordinary or to a line of division, though the latter but rarely. [[Azure]], a [[Bend]] [[Argent]] between four cotises [[Potent]] or--SANXER. [[Azure]], a [[Bend]] [[Argent]] two cotises [[Potent]] on the upper [[Side]] or--[[Champagne]]. [[Argent]], on a [[Plain]] [[Bend]] between two cotises [[Potent]] on the outer edge [[Sable]], a tilting [[Spear]] of the first--CARMICHAEL[afterwards COULTHART]. [[Gules]], a [[Tower]] between three cinquefoils [[Argent]], within a [[Bordure]] [[Potent]] [[Ermine]]--HAMILTON. [[Ermine]], a [[Chief]] [[Potent]] [[Quarterly]] or and [[Gules]]--PECKHAM.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Potent)*

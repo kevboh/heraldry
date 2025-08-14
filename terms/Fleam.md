@@ -1,0 +1,6 @@
+# Fleam
+
+Fleme, or Flegme: a form, as shewn in the margin, representing an [[Ancient]] [[Lancet]] borne by the Company of BARBER-SURGEONS. [[Quarterly]] first and fourth [[Sable]], a [[Chevron]] between three flemes [[Argent]][i.e. [[Arms]] granted 1452], second and third per [[Pale]] [[Argent]] and [[Vert]], a [[Spatula]] in [[Pale]] [[Argent]] surmounted of a [[Rose]] [[Gules]] charged with another of the first, the first [[Rose]] regally crowned [[Proper]]; between the four quarters a [[Cross]] of S.[[George]] [[Gules]], charged with a [[Lion]] [[Passant]] [[Gardant]] or--BARBERS' Company, London, [Barbers' Company incorporated, 1461: then Barbers and Surgeons united, 1540; conferred, 1630; union dissolved, 1745]. [[Ermine]], two surgeon's fleams in [[Saltire]] [[Gules]]--TYTHERLEY, Hants. [[Sable]], three fleams [[Argent]]--RENDACY. [[Argent]], a [[Chevron]] [[Gules]] between three fleams or--CHETHAM, co. Derby. [[Gules]], two dirks in [[Saltire]] [[Argent]], points downwards, hilts and pomels or, in [[Base]] a [[Lancet]] open [[Proper]]--M'KAILE, Aberdeen.
+
+---
+*Source: [Parker's Glossary, Page F](https://www.heraldsnet.org/saitou/parker/Jpglossf.htm#Fleam)*

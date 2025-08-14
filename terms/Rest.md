@@ -1,0 +1,6 @@
+# Rest
+
+This is puzzling [[Device]], but the more probable interpretation is that it represents a [[Spear]] [[Rest]], though possibly in one or two cases a [[Horn]] from had drawing, has been mistaken for it. The [[Device]] is called by Leigh and others [[Sufflue]], and by Guillim [[Clarion]], though he hints that it may be a [[Rudder]] . Gibbon proposes the term Organ-[[Rest]] , but mentions a MS. wherein it is called Claricimbal, or Clavecimbal. Morgan terms it a Clarendon, obviously a mistake for [[Clarion]]. It is otherwise called a Clavicord. [[Rest]], however, is the term generally used for the [[Device]] . [[Azure]], three [[Rest]] or--BESSYNG, Staffordshire. [[Gules]], a [[Chevron]] [[Ermine]] between three clarions or--HICKES. [[Gules]], three clarions[or rests] or--CARTERET, GRANVILLE. Per [[Saltire]] [[Gules]] and [[Vert]], three clarions or--GREENFIELD. [[Gules]], a [[Chevron]] [[Argent]] between three organ-rests [[Proper]]--MYLES, Dartford, Kent. Or, a [[Fesse]] [[Bendy]] of eight, [[Sable]] and [[Argent]] between three rests [[Gules]]--LINGARD. [[Gules]], a [[Chevron]] [[Argent]] between three rests or--Sir Thomas ARTHUR.
+
+---
+*Source: [Parker's Glossary, Page R](https://www.heraldsnet.org/saitou/parker/Jpglossr.htm#Rest)*

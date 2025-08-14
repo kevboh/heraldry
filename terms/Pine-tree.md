@@ -1,0 +1,13 @@
+# Pine-tree
+
+![DYCHFIELD.](images/Pine-tree_b72f43c4.gif)
+
+(fr. pin)
+
+This [[Tree]] occurs in some few coats of [[Arms]], and more frequently the Pine-[[Apple]](fr. pomme de pin), or rather the [[Cone]] of the [[Pine-[[Tree]]]] . In some modern instances the fruit of the [[Tree]] is represented, but then the term [[Ananas]] ought to be employed to prevent confusion. [[Argent]], on a [[Mount]] in [[Base]] a [[Pine-[[Tree]]]] [[Fructed]] all [[Proper]]--PYNE. [[Argent]], in [[Base]] on a [[Mount]] [[Proper]] a [[Pine-[[Tree]]]] [[Vert]], a [[Talbot]] tied thereto [[Proper]], and from one of the branches a buglehorn [[Pendent]] of the second within a [[Bordure]] of the third--LOUTHIAN, Edinburgh. [[Argent]], three pine-trees [[Erased]] [[Proper]], [[Fructed]] or--BRAYE, Cornwall. [[Argent]], three pine-apples[i.e. cones] [[Gules]]--DYCHFIELD, Essex. [[Argent]], a [[Chevron]] between three pine cones [[Slipped]] [[Erect]] [[Gules]]--APPURLEY. [[Argent]], between two chevrons [[Sable]] three pines[i.e. pine cones] [[Pendent]] [[Vert]]--ASHFORD. [[Azure]], a [[Dolphin]] [[Embowed]] [[Naiant]] between three pine cones [[Erect]] or--FISHER. [[Azure]], on a [[Chevron]] [[Argent]] between in [[Chief]] two roses of the last and in [[Base]] an [[Ananas]] leaved or, a [[Pair]] of [[Palm]] branches [[Vert]]--PAULMIER, co. Devon. [[Argent]], a [[Negro]] cutting with a [[Bill]] a [[Sugar-cane]] [[Proper]], on a [[Chief]] [[Azure]] two pine-apples[i.e. [[Ananas]]] or leaved and crowned of the last--CHAMBERS, Hanover, Jamaica; granted
+
+1771. Besides the pine, the fir(fr. [[Sapin]]) the ceder and the [[Cypress]] are sometimes mentioned; the [[Sprig]] of the latter appears occasionally with that of [[Laurel]]. [[Argent]], a [[Fir-[[Tree]]]] growing out of a [[Mount]] in [[Base]] [[Vert]], [[Surmounted by]] a [[Sword]] [[Bendwise]] [[Azure]] ensigned on the [[Point]] with an imperial [[Crown]] [[Proper]]--MACGREGOR. Or, a [[Lion]] [[Rampant]] [[Gules]], in [[Chief]] three fir-trees [[Eradicated]] [[Vert]], on a [[Canton]] [[Argent]] a [[Flag]] [[Azure]] charged with a [[Saltire]] of the fourth--FARQUHARSON, co. Aberdeen. [[Argent]], on a [[Mount]] a [[Grove]] of firs [[Proper]]--WALKINSHAND, [[Scotland]]. [[Argent]], a [[Cedar]]-[[Tree]] between two mounts of [[Flowers]] [[Proper]] on a [[Chief]] [[Azure]] a [[Dagger]] [[Erect]] [[Proper]], [[Pomel]] and [[Hilt]] or between two mullets of six points [[Gold]]--MONTEFIORE, Ramsgate, Sussex, and London; Baronetcy,
+1846. [[Azure]], three [[Cypress]] sprigs or--BIRKIN.
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Pine tree)*

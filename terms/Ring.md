@@ -1,0 +1,8 @@
+# Ring
+
+The most important [[Bearing]] of this name is the [[Gem-[[Ring]]]], that is a finger-[[Ring]](fr. [[Bague]]) set with a jewel, and this is sometimes described as [[Stoned]] , [[Gemmed]] , or jewelled of another [[Tincture]]: sometimes the name of the gem is mentioned. [[Gules]], three rings(or annulets) or, [[Gemmed]] [[Azure]](or encircled with sapphires [[Proper]])--EGLINGTOUN, [[Scotland]]. [[Argent]], in [[Chief]] a [[Gem-[[Ring]]]] [[Gules]]; out of a [[Mount]] in [[Base]] three trefoils [[Vert]]--DORRIEN, co. Herts. Per [[Fesse]] [[Gules]] and or, [[Pale]] counterchanged, three gem-rings of the second [[Stoned]] [[Azure]]--LAWDER. [[Gules]], three gem-rings [[Argent]] [[Stoned]] [[Azure]]--MYCHILSTAN. [[Azure]], three fleurs-de-[[Lis]] or, [[Quarterly]] with [[Gules]] three rings [[Gold]] [[Gemmed]] [[Azure]]; [[Over all]] a [[Cross]] [[Wavy]] or charged with a [[Mullet]] between four crescents likewise [[Azure]]--MONTGOMERY, co. Peebles,
+
+1801. [[Azure]], a [[Dove]] [[Proper]] on a [[Chief]] [[Ermine]] three annulets or, each enriched with a [[Ruby]]--BEVAN, Carmarthen. Rings of other kinds are incidentally mentioned, but they are more properly termed Annulets , q.v. An [[Anchor]] also should be represented with its [[Ring]] and grappling-irons, q.v.; and the rings of [[Keys]] are also sometimes named, but usually termed bows . See also [[Ring]] of [[Mars]] under [[Letters]] . [[Barry]] of six [[Argent]] and [[Azure]], [[Over all]] an [[Anchor]] with two cables [[Fixed]] to the [[Ring]] [[Noded]] and [[Pendent]] or--ALLEN, London.
+
+---
+*Source: [Parker's Glossary, Page R](https://www.heraldsnet.org/saitou/parker/Jpglossr.htm#Ring)*

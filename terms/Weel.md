@@ -1,0 +1,8 @@
+# Weel
+
+[[[[Fish]]-[[Weel]]]] or [[Fish]]-[[Basket]] is a contrivance [[Still]] used in rivers to catch [[Fish]]. The charges appear to be drawn in various ways, but of those shewn in the margin the first is the more ordinary form of a [[Weel]] , while the second seems to be usually blazoned a [[Fish]]-[[Basket]]. The terms eel-pots , [[Weir]]-baskets, occur in describing certain crests, and they have been mistaken for flasks , [[Jars]] , &c., e.g. in the [[Arms]] of WILLARD. Or, a [[Chevron]] between two [[Fish]]-baskets[weels or eel-pots]--FOLEBARNE. [[Argent]], a [[Chevron]] [[Ermine]] between three [[Fish]]-baskets, hoops outwards [[Vert]]--WYLLEY,
+
+1716. Per [[Bend]] [[Gules]] and [[Azure]], a [[Fish]]-[[Basket]] [[Weel]], or [[Eel-[[Pot]]]] in [[Bend]] or; on a [[Chief]] [[Azure]] a [[Wolf]]'s [[Head]] [[Erased]] [[Sable]] between two ogresses--WHEELER, co. Worcester. [[Gyronny]] of eight, [[Gules]] and or, a [[[[Fish]]-[[Weel]]]] in [[Fesse]] [[Sable]]--FORTON. [[Argent]], on a [[Chevron]] [[Sable]] between three flasks or [[Jars]][they are weels] [[Proper]] five [[Ermine]] spots of the first--WILLARD, Eastbourne, Sussex. A [[Weir]]-[[Basket]] filled with [[Fish]]--[[Seal]] of William WEARE, of Weare Gifford, Devonshire. An [[Eel-[[Pot]]]] per [[Pale]] [[Argent]] and [[Vert]]--The [[Badge]] of Lord WILLIAMS of Thame(now borne by the [[Earl]] of Abingdon).
+
+---
+*Source: [Parker's Glossary, Page W](https://www.heraldsnet.org/saitou/parker/Jpglossw.htm#Weel)*

@@ -1,0 +1,6 @@
+# Landscapes
+
+Several views and [[Landscapes]], with skies and [[Sea]], have been gradually introduced into modern [[Heraldry]], but it is needless to say that their introduction in an absolute departure from the principles by which the choice of [[Ancient]] devices was guided. Perhaps one of the first to adopt the innovation was the [[Trinity]] House; but other companies did the same, and then [[Indian]] and naval officers followed suit, with scenes in India or [[Sea]] [[Pieces]]. See also under [[Flowers]] . [[Azure]], a [[Cross]] [[Gules]], between four ships of three masts each under full [[Sail]] all [[Proper]]; on each [[Sail]], pennant, and [[Ensign]], a [[Cross]] [[Gules]], and each [[Quarter]] painted as a [[Sea]]-piece with sky, [[Sea]], &c., all [[Proper]]--[[Trinity]] HOUSE Guild or Confraternity[Inc. 1515]. [[Azure]], a [[Globe]] whereon are represented the Straits of Magellan and Cape [[Horn]], all [[Proper]]; in the [[Sinister]] [[Chief]] [[Point]] two herrings hauriant in [[Saltire]] [[Argent]], crowned or; on a [[Canton]] the united [[Arms]] of Great Britain of the second--SOUTH [[Sea]] Company, established by Act of Parliament, 1712.
+
+---
+*Source: [Parker's Glossary, Page L](https://www.heraldsnet.org/saitou/parker/Jpglossl.htm#Landscapes)*

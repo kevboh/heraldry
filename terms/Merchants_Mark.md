@@ -1,0 +1,6 @@
+# Merchant's Mark
+
+Since those engaged in trade were not formerly allowed to [[Bear]] [[Arms]], the merchants adopted 'marks,' often composed of their initials or other special [[Letters]] intertwined, and sometimes other devices intermingled; and, though contrary to rule, they placed them in shields and sometimes marshalled them, with [[Arms]] . The subject of merchants' marks, found as they are frequently in stained glass, on brasses and carved in [[Wood]] and tone, is too wide a subject to treat in a short article; besides which they scarcely come under the [[Head]] of [[Heraldry]] . One example is given, which is characteristic of vary many others. It is from stained glass in S.[[Michael]]'s [[Church]] , Oxford. The [[Letters]] may possibly signify Thomas R ... Merchant of Oxford. From the [[White]] roses([[Barbed]] and [[Seeded]] or) we may infer that he was attached to the House of York.
+
+---
+*Source: [Parker's Glossary, Page M](https://www.heraldsnet.org/saitou/parker/Jpglossm.htm#Merchant's Mark)*

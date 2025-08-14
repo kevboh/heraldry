@@ -1,0 +1,6 @@
+# Collar
+
+A [[Plain]] [[Collar]] is not unfrequently found surrounding the necks of Dogs, Lions, &c. It is generally of [[Gold]] , sometimes of [[Silver]] , rarely of another [[Tincture]]. The [[Plain]] [[Collar]] does not appear to be employed separately as a [[Charge]] , but when an animal is said to be '[[Collared]]' or [[Gorged]](fr. [[Accolé]] or colleté) a [[Plain]] [[Collar]] is implied; [[Still]] animals are often [[Gorged]] with ducal and other coronets. When a beast is [[Gorged]] and chained, the [[Chain]] must be affixed to the [[Collar]] and [[Reflected]] over the back, as in the annexed example. Sometimes a double [[Collar]] is named. [[Argent]], a [[Lion]] [[Rampant]], [[Gules]], [[Ducally [[Gorged]]]] and chained or--PHILIPPS, Pembroke. Sire Johan de HAVERINGE, de [[Argent]] a un [[Lion]] rampaund de [[Goules]] od la couwe forchie e un [[Coler]] de azur--[[Roll]], temp. ED. II. [[Argent]], three annulets or, on a [[Chief]] [[Argent]] a [[Greyhound]] [[Courant]] [[Gules]] [[Collared]] of the second--RHODES. [[Sable]], a [[Lion]] [[Rampant]] [[Ermine]] with a [[Collar]] [[Gemel]] [[Azure]]; therefrom [[Pendent]] on [[Escutcheon]] of the last charged with a [[Mullet]] [[Argent]]--POWNALL, Lancaster.
+
+---
+*Source: [Parker's Glossary, Page C](https://www.heraldsnet.org/saitou/parker/Jpglossc.htm#Collar)*

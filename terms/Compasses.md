@@ -1,0 +1,8 @@
+# Compasses
+
+(fr. compas)
+
+In the insignia of the Company of Carpenters, as [[Well]] as in others named, this instrument is borne [[Expanded]] chevronwise, as shewn in the margin. For the Compass Dial, See under Magnetic [[Needle]]. [[Argent]], a [[Chevron]] [[Engrailed]] between three [[Pairs]] of [[Compasses]] [[Expanded]] at the points [[Sable]]--Company of CARPENTERS. [[Argent]], an [[Annulet]] between the legs of a [[Pair]] of [[Compasses]] [[Sable]]--HADLEIGH. [[Azure]], three [[Pairs]] of [[Compasses]] extended or, pointed [[Sable]]--BONNY. Per [[Chevron]] [[Crenelly]] or and [[Sable]], three [[Pairs]] of [[Compasses]] extended counterchanged--CARTWRIGHT. [[Gules]], a [[Chevron]] [[Argent]] between two [[Pairs]] of [[Compasses]] in [[Chief]] extended at the points and a [[Sphere]] in [[Base]] or; on a [[Chief]] of the last a [[Pale]] [[Azure]] between two roses of the first [[Seeded]] of the third [[Barbed]] [[Vert]]; on the [[Pale]] an [[Escallop]] of the second--JOINERS' Company[Inc. 1569]. [[Sable]], on a [[Chevron]] [[Engrailed]] between three towers [[Argent]] a [[Pair]] of [[Compasses]] of the first--MASONS' Company[Inc. 1411; [[Arms]] granted 1473]. [[Sable]], on a [[Chevron]] between three towers [[Argent]] a [[Pair]] of [[Compasses]] open chevronways of the first--The FREEMASONS' Society[as given by Edmondson].
+
+---
+*Source: [Parker's Glossary, Page C](https://www.heraldsnet.org/saitou/parker/Jpglossc.htm#Compasses)*

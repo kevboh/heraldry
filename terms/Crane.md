@@ -1,0 +1,6 @@
+# Crane
+
+This bird(grus cineria, fr. [[Grue]]) is in [[Heraldry]] often confounded with the [[Heron]] and [[Stork]], it being in ordinary drawing precisely similar. It is borne by the following, and in two cases it will be observed that the [[Crane]] holds in the [[Dexter]] [[Foot]] a stone, a somewhat singular [[Device]]. [[Argent]], a [[Crane]] [[Sable]] standing on a [[Staff]] [[Raguly]] in [[Base]] [[Vert]]--[[Crane]], Cornwall. [[Azure]], a [[Crane]] thrust through with a [[Sword]] [[Argent]]--FITHIE, [[Scotland]]. [[Gules]], a [[Saltire]] [[Ermine]], between two cranes in [[Pale]] [[Argent]] and two garbs in [[Fesse]] or--KIRSOPP, Northumberland. [[Gules]], a [[Crane]] without the [[Head]] [[Argent]]--FINNIE, [[Scotland]]. [[Argent]], a [[Crane]] holding a stone in the [[Dexter]] [[Foot]] [[Gules]]; on a [[Chief]] [[Vert]] three crescents of the first--SIMPSON, [[Scotland]]. Per [[Chevron]] or and [[Gules]], in [[Chief]] two cinquefoils of the second [[Stalked]] and leaved [[Vert]], and in [[Base]] a [[Crane]], [[Argent]], in the [[Dexter]] [[Foot]] a stone [[Sable]]--DEARMAN.
+
+---
+*Source: [Parker's Glossary, Page C](https://www.heraldsnet.org/saitou/parker/Jpglossc.htm#Crane)*

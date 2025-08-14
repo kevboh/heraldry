@@ -1,0 +1,8 @@
+# Embroiderers' Broaches
+
+![Quills.](images/Embroiderers_Broaches_084d76e0.gif)
+
+[[Trundles]], and [[Quill]]. The broach is an instrument used by embroiderers, and borne by their several companies; it is represented as in the margin, but as a rule two are borne together in [[Saltire]]. The Trundle represents a [[Quill]] of [[Gold]] thread, two of which are represented in the [[Arms]] of the London company, as in fig. 1, though in the drawing there appears to be some confusion between the [[Trundles]], fusils, and quills when full. [[Quill]] (or [[Wheel]] [[Quill]] ) of [[Yarn]], if full, would be represented as in fig. 2; an empty [[Quill]] as in fig. 3; but there are many varieties of drawing of the same [[Arms]] . See also [[Fusil]] . [[Paly]] of six, [[Argent]] and [[Azure]], on a [[Fesse]] [[Gules]] between three lions [[Passant]] [[Guardant]] or, two [[Broaches]] in [[Saltire]] between two [[Trundles]](i.e. quills of [[Gold]] thread) or--EMBROIDERERS' COMPANY of London[incorporated 1562]. [[Gules]], two [[Broaches]] in [[Saltire]] [[Argent]], between as many [[Trundles]] or, on a [[Chief]] of the second a [[Lion]] [[Passant]] [[Gules]]--EMBROIDERERS' COMPANY at Bristol and Chester. [[Argent]], three weaver's shuttles [[Sable]], topped and [[Furnished]] with quills of [[Yarn]], the threads [[Pendent]] or--SHUTTLEWORTH.
+
+---
+*Source: [Parker's Glossary, Page E](https://www.heraldsnet.org/saitou/parker/Jpglosse.htm#Embroiderers' Broaches)*

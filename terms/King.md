@@ -1,0 +1,6 @@
+# King
+
+The title and position of the [[King]] has given rise to much discourse by heraldic writers, but there is nothing very practical to be derived from such discourses. The [[King]]'s [[Arms]] have already been treated of under [[Arms]] royal, the [[Kings of [[Arms]]]] under Heralds . It should, however, be observed that on one or two coats of [[Arms]] a [[King]] is borne as a [[Charge]] , and generally a full description is given. [[Argent]], on a [[Mount]] a [[Bear]] standing against a [[Tree]] all [[Proper]], the [[Bear]] [[Collared]] and chained or, between two escutcheons in [[Fesse]], each charged wit the [[Arms]] of [[France]] and [[England]] [[Quarterly]]; on a [[Chief]] [[Argent]] a [[King]] crowned and [[Habited]] [[Proper]] holding in his [[Dexter]] [[Hand]] a [[Mound]] and in the [[Sinister]] a [[Sceptre]] both or--[[Town]] of BERWICK-UPON-TWEED. [[Sable]], a [[King]] enthroned [[Proper]]--[[Ireland]]; Harl. MS. 4039.
+
+---
+*Source: [Parker's Glossary, Page K](https://www.heraldsnet.org/saitou/parker/Jpglossk.htm#King)*

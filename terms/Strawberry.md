@@ -1,0 +1,6 @@
+# Strawberry
+
+The leaf only is the part usually borne, though in one case sprigs [[Fructed]] occur. The more frequent term for the [[Strawberry]]-leaf is the [[Frasier]], which is a Scotch term for a [[Cinquefoil]] ; hence some contend that this [[Charge]] should be represented merely as such. [[Sable]], on a [[Bend]] between in [[Chief]] a [[Greyhound]] [[Courant]] [[Bendwise]] and in [[Base]] a [[Dolphin]] [[Haurient]] [[Argent]], three torteaux; a [[Chief]] of the second charged with three sprigs of [[Strawberry]] [[Fructed]] [[Proper]]--HOLLIST, Midhurst, Sussex. [[Azure]], three garbs or with a [[Strawberry]] leaf in the centre--CUMING, Moray, temp. James V. [[Azure]], three frasiers [[Argent]]--FRASER, Pitcallain. [[Azure]], a [[Lion]] [[Rampant]] [[Argent]] crowned with an [[Antique]] [[Crown]] or [[Armed]] and [[Langued]] [[Gules]] within a [[Bordure]] of the second charged with six frasiers of the first--MAC DOUGALL, Mackerston, co. Roxburgh.
+
+---
+*Source: [Parker's Glossary, Page S](https://www.heraldsnet.org/saitou/parker/Jpglosss.htm#Strawberry)*

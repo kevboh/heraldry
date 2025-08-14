@@ -1,0 +1,10 @@
+# Baton
+
+(fr. bâton)
+
+(though the old fr. Baston, Battoon, or Batune, is used almost entirely for the [[Bendlet]]). It resembles the [[Diminutive]] of the [[[[Bend]] [[Sinister]]]] (and hence often called a [[Sinister]] [[Baton]] ) is general form, but usually [[Couped]] at both extremities. The [[Sinister]] [[Baton]] was in later times made to be a mark of the illegitimacy of the first bearer, and to be of [[Metal]] when assigned to the illegitimate descendants of royalty, but in every other case to be of colour, even though placed upon another colour. Accordingly, the following [[Arms]] were assigned by modern heralds:-- [[Gules]], two lions [[Passant]] [[Guardant]][HENRY I.] with a batoon [[Sinister]] [[Azure]]--REGINALD, [[Base]] son of Henry I., created [[Earl]] of Cornwall, It was said that the [[Baton]] should not be laid aside until three generations had borne it, and not then, unless succeeded by some other mark assigned by the [[King]] of [[Arms]], or unless the coat was changed. [[Dexter]] batons are but rarely met with. Sometimes a small [[Baton]] appears in the mouths(fr. [[Baillonné]]) or between the paws of animals, such as lions , dogs , bears , &c., but this almost entirely in crests. [[Quarterly]] [[Vert]] and or a [[Couped]] baston of the second--DE HISPANIA. [[Gules]], on a [[Bend]] [[Engrailed]] or, a baston [[Azure]]--ELLIOT(1666). [[Gules]], a [[Chevron]] [[Raguly]] of two bastons [[Couped]] at the top [[Argent]]--Christopher DRAIESFIELD, Harl. MS.
+
+1386. [[Argent]], a [[Lion]] [[Rampant]] [[Azure]], a [[Dexter]] [[Baton]] [[Compony]] or and [[Gules]]--Sir Richard de DOCKESSEYE. [[Argent]], a [[Lion]] [[Rampant]] [[Gules]], [[Over all]] a [[Dexter]] baston [[Compony]] or and [[Azure]]--Piers LUCIEN. [[Argent]], a [[Lion]] [[Rampant]] [[Sable]] holding a [[Baton]] in [[Pale]] [[Azure]]--WILLISBY. In the sense of an ordinary [[Bendlet]] , (q.v.) Monsire JEFFREY DE CORNEWALE, d'[[Argent]] une lyon de [[Gules]] couronne d'or: une baston de [[Sable]] [[Charge]] de trois mullets d'or--[[Roll]], temp. ED. III.
+
+---
+*Source: [Parker's Glossary, Page B](https://www.heraldsnet.org/saitou/parker/Jpglossb.htm#Baton)*

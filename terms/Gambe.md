@@ -1,0 +1,8 @@
+# Gambe
+
+![POWIS.](images/Gambe_4e2b9ab2.gif)
+
+Or [[Jambe]]: the [[Leg]] of a beast. If [[Couped]] or [[Erased]] at the middle joint it is not a [[Jambe]] but a [[Paw]], as in the example given under [[Seal]] , q.v. Or, a [[Lion]]'s [[Jambe]] [[Inverted]] and [[Erased]] in [[Bend]] [[Gules]]--POWIS. [[Gules]], three [[Lion]]'s jambes [[Erased]] and [[Inverted]] [[Argent]]--NEWDIGATE, Surrey. [[Azure]], a [[Lion]]'s gamb [[Erased]] in [[Fesse]] between two chains or; on a [[Canton]] of the last a [[Rose]] [[Gules]] [[Barbed]] and [[Seeded]] [[Proper]]--Brian DUPPA, Bp. of Chichester, 1638; of Salisbury, 1641; of Winchester, 1660-62. [[Argent]], a [[Lion]]'s gamb [[Erased]] in [[[[Bend]] [[Sinister]]]], claw in [[Base]], [[Sable]]; a [[Canton]] [[Gules]]--RIGAUD. [[Azure]], two [[Lion]]'s gambs issuing out of the [[Base]] of the [[Escutcheon]], and forming a [[Chevron]] [[Argent]]; between the gambs a [[Fleur-de-[[Lis]]]] or--CHIPPENDALE, Leicester. [[Azure]], on a [[Bend]] between six mullets or, a [[Bear]]'s gamb [[Couped]] at the knee [[Sable]]--BRETORON. [[Gules]], on a [[Bend]] [[Argent]] three [[Lion]]'s paws [[Erased]] [[Azure]]--SPARMAN, Suffolk. [[Sable]], a [[Maunch]] [[Argent]] within a [[Bordure]] or, charged with eight [[Pairs]] of [[Lion]]'s paws saltireways [[Erased]] [[Gules]]--Philip WHARTON. Monsire Thomas de VERDON, [[Port]] [[Sable]], a une lyon dargent; en le [[Paw]] de lyon une [[Rouke]] de [[Gules]]--[[Roll]], temp. ED. III.
+
+---
+*Source: [Parker's Glossary, Page G](https://www.heraldsnet.org/saitou/parker/Jpglossg.htm#Gambe)*

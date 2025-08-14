@@ -1,0 +1,6 @@
+# Primrose
+
+This flower occurs in some few instances. Though the colour varies, the shape of the natural flower should be retained. Or, three primroses within a double [[Tressure]] [[Flory]] counterflory [[Gules]]--[[Primrose]]. [[Argent]], on a [[Fesse]] [[Azure]] between three primroses [[Gules]] as many mullets or--[[Primrose]], [[Scotland]]. [[Argent]], on a [[Fesse]] [[Azure]] three primroses of the [[Field]]--[[Primrose]]. Or, a [[Lion]] [[Rampant]] [[Vert]] [[Armed]] and [[Langued]] [[Gules]]--[[Primrose]], Dalmeny, [[Scotland]]; [quartering [[Argent]] on a [[Fesse]] [[Azure]] between three primroses [[Vert]] as many mullets or]. [[Azure]], a [[Chevron]] [[Argent]] between three primroses [[Slipped]] [[Proper]]--CARSTAIRS, Kilconquhar. [[Azure]], on a [[Saltire]] between a [[Mullet]] in [[Chief]] and [[Base]] and a decrescent and increscent in [[Fesse]] [[Argent]] a [[Primrose]] [[Slipped]] [[Proper]]--HAGNE, [[Scotland]].
+
+---
+*Source: [Parker's Glossary, Page P](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm#Primrose)*
